@@ -1,0 +1,30 @@
+{
+ "slug": "2026-12-04-laura-geller-baked-palette",
+ "pick": 135,
+ "category": "Beauty",
+ "asin": "B0BBH8FRYL",
+ "name": "Laura Geller Best of the Best Baked Palette",
+ "credit": "Image: Laura Geller New York",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1060,
+   1520
+  ],
+  "headline": "Your Whole Face in One Palette",
+  "sub": "Blush · Bronzer · 2 Highlighters · 3 Shadows",
+  "badge": {
+   "text": "7 pans",
+   "xy": [
+    620,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "hero": "img/kv.jpg"
+ }
+}

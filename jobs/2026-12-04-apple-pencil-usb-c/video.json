@@ -1,0 +1,30 @@
+{
+ "slug": "2026-12-04-apple-pencil-usb-c",
+ "pick": 136,
+ "category": "Tech",
+ "asin": "B0CL7J12YK",
+ "name": "Apple Pencil (USB-C)",
+ "credit": "Image: Apple",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1700
+  ],
+  "headline": "Take Notes Right on Your iPad",
+  "sub": "Tilt-aware · Snaps on magnetically · USB-C",
+  "badge": {
+   "text": "USB-C",
+   "xy": [
+    600,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv_rot.jpg",
+  "hero": "img/hero.jpg"
+ }
+}
