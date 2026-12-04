@@ -26,5 +26,131 @@
  "images": {
   "kv": "img/kv.jpg",
   "hero": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    650,
+    690,
+    1300
+   ],
+   "to": [
+    650,
+    690,
+    1150
+   ],
+   "line": "Coffee in your work bag, right next to your laptop, and not a single drip.",
+   "hl": [
+    "Coffee",
+    "bag,",
+    "laptop,",
+    "drip."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    650,
+    580,
+    900
+   ],
+   "to": [
+    650,
+    570,
+    800
+   ],
+   "line": "Meet the Owala SmoothSip Slider. A twelve-ounce tumbler with a slider lid that's leakproof when closed.",
+   "hl": [
+    "Owala",
+    "SmoothSip",
+    "Slider.",
+    "twelve-ounce",
+    "leakproof"
+   ],
+   "badge": {
+    "big": "12 oz",
+    "small": "slider lid"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    650,
+    620,
+    1300
+   ],
+   "to": [
+    650,
+    600,
+    1200
+   ],
+   "line": "It keeps coffee hot up to six hours, sips like your favorite mug, and fits most car cup holders.",
+   "hl": [
+    "hot",
+    "six",
+    "hours,",
+    "mug,",
+    "cup",
+    "holders."
+   ],
+   "chips": [
+    "Commutes",
+    "Desk days",
+    "Gifts"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "PRO TIP",
+   "boxes": [
+    [
+     "Close",
+     "slider"
+    ],
+    [
+     "Lid",
+     "dishwasher"
+    ],
+    [
+     "Cup",
+     "hand wash"
+    ]
+   ],
+   "note": "Keep the slider closed between sips to hold the heat.",
+   "line": "Pro tip: slide the lid shut between sips to hold the heat. The lid is dishwasher safe, but hand-wash the cup.",
+   "hl": [
+    "shut",
+    "heat.",
+    "dishwasher",
+    "hand-wash"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    650,
+    690,
+    1300
+   ],
+   "to": [
+    650,
+    690,
+    1300
+   ],
+   "line": "It's pick number one hundred thirty-two. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "thirty-two.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
