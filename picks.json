@@ -2896,5 +2896,49 @@
   "short": null,
   "short_date": null,
   "in_weekly": false
+ },
+ {
+  "pick": 135,
+  "date": "2026-12-04",
+  "category": "Beauty",
+  "sub": "Makeup",
+  "name": "Laura Geller Best of the Best Baked Palette (Full Face: blush, bronzer, 2 highlighters, 3 eyeshadows)",
+  "asin": "B0BBH8FRYL",
+  "asin_sources": [
+   "asinsight.com/report/US/eyeshadow-palette #1: B0BBH8FRYL 'LAURA GELLER Best of the Best Baked Palette – Full Face Palette' 4.5, ~9.9K",
+   "desertcart.ni/products/497190264: ASIN B0BBH8FRYL 'LAURA GELLER NEW YORK The Best of the Best Baked Palette'"
+  ],
+  "sales_signal": "4.5★, ~9.9K ratings (asinsight 'eyeshadow-palette' #1); on Laura Geller best-sellers",
+  "short_score": 8,
+  "kw": "Laura Geller baked palette",
+  "post": "https://www.yaypicks.com/2026/12/laura-geller-baked-palette-review-full.html",
+  "job": "jobs/2026-12-04-laura-geller-baked-palette",
+  "amazon": "https://www.amazon.com/dp/B0BBH8FRYL?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false,
+  "batch": "sprint50"
+ },
+ {
+  "pick": 136,
+  "date": "2026-12-04",
+  "category": "Tech",
+  "sub": "Gadgets & Smart Home",
+  "name": "Apple Pencil (USB-C)",
+  "asin": "B0CL7J12YK",
+  "asin_sources": [
+   "asinsight.com/report/US/apple-pencil #3: B0CL7J12YK 'Apple Pencil (USB-C): Device Compatibility Check Required - Pixel-Perfect…' 4.6, ~11.4K",
+   "desertcart.ma/products/578787434: ASIN B0CL7J12YK 'Apple Pencil (USB-C)'"
+  ],
+  "sales_signal": "4.6★, ~11.4K ratings (asinsight 'apple-pencil' #3)",
+  "short_score": 7,
+  "kw": "Apple Pencil USB-C",
+  "post": "https://www.yaypicks.com/2026/12/apple-pencil-usb-c-review-precise.html",
+  "job": "jobs/2026-12-04-apple-pencil-usb-c",
+  "amazon": "https://www.amazon.com/dp/B0CL7J12YK?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false,
+  "batch": "sprint50"
  }
 ]
