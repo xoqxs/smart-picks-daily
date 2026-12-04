@@ -1,0 +1,30 @@
+{
+ "slug": "2026-12-04-shark-steam-mop",
+ "pick": 131,
+ "category": "Home & Kitchen",
+ "asin": "B0768ZC23W",
+ "name": "Shark S1000 Steam Mop",
+ "credit": "Image: Shark",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1900
+  ],
+  "headline": "No-Bucket Steam Mopping",
+  "sub": "Steam in 30s · Washable pads · Light",
+  "badge": {
+   "text": "30s",
+   "xy": [
+    640,
+    600
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "hero": "img/kv.jpg"
+ }
+}

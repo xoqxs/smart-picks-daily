@@ -1,0 +1,30 @@
+{
+ "slug": "2026-12-04-cosori-glass-electric-kettle",
+ "pick": 130,
+ "category": "Home & Kitchen",
+ "asin": "B08PP48979",
+ "name": "COSORI Glass Electric Kettle 1.7 L",
+ "credit": "Image: COSORI",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   800,
+   820,
+   1560
+  ],
+  "headline": "Fast-Boil Glass Kettle",
+  "sub": "1.7 L · Blue LED · Auto Shut-Off",
+  "badge": {
+   "text": "1.7 L",
+   "xy": [
+    640,
+    380
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "hero": "img/kv.jpg"
+ }
+}
