@@ -26,5 +26,134 @@
  "images": {
   "kv": "img/kv.jpg",
   "hero": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    960,
+    1030,
+    1500
+   ],
+   "to": [
+    960,
+    1030,
+    1340
+   ],
+   "line": "One compact, one brush, and your whole face is done. This is the palette people keep in their handbag.",
+   "hl": [
+    "One",
+    "compact,",
+    "whole",
+    "face",
+    "handbag."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    1230,
+    1150
+   ],
+   "to": [
+    1000,
+    1230,
+    1050
+   ],
+   "line": "Meet the Laura Geller Best of the Best Baked Palette: a blush, a bronzer, two highlighters and three eyeshadows.",
+   "hl": [
+    "Laura",
+    "Geller",
+    "Baked",
+    "Palette:",
+    "blush,",
+    "bronzer,"
+   ],
+   "badge": {
+    "big": "7",
+    "small": "baked shades"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    960,
+    1090,
+    820
+   ],
+   "to": [
+    960,
+    1090,
+    740
+   ],
+   "line": "The baked powders blend softly, so it's beginner friendly and easy to pack for trips. A lovely gift, too.",
+   "hl": [
+    "blend",
+    "softly,",
+    "beginner",
+    "friendly",
+    "trips.",
+    "gift,"
+   ],
+   "chips": [
+    "Beginners",
+    "Travel",
+    "Gifts"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "Light",
+     "layers"
+    ],
+    [
+     "Mirror",
+     "built in"
+    ],
+    [
+     "Soft",
+     "neutrals"
+    ]
+   ],
+   "note": "Soft, neutral shades: made for everyday natural looks.",
+   "line": "Quick tip: build it up in light layers. The built-in mirror makes touch-ups easy, and the soft neutral shades suit everyday looks.",
+   "hl": [
+    "light",
+    "layers.",
+    "mirror",
+    "neutral",
+    "everyday"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    960,
+    1030,
+    1500
+   ],
+   "to": [
+    960,
+    1030,
+    1500
+   ],
+   "line": "It's pick number one hundred thirty-five. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "thirty-five.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
