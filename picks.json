@@ -2828,5 +2828,68 @@
   "short_date": null,
   "in_weekly": false,
   "batch": "sprint50"
+ },
+ {
+  "pick": 132,
+  "date": "2026-12-04",
+  "category": "Home & Kitchen",
+  "sub": "Drinkware & Coffee",
+  "name": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, 12 oz (Vanilla Bean)",
+  "asin": "B0DF472VMZ",
+  "asin_sources": [
+   "asinsight.com/report/US/owala-coffee-tumbler #4 (and /owala-12oz #2): B0DF472VMZ 'Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, 12 oz, Vanilla Bean' 4.6, ~14.1K, ~10K/month",
+   "sentinel.rocketium.com/products/amazon/B0DF472VMZ: same title, 4.6, 9,960 reviews, #5 Kitchen & Dining, #2 Insulated Tumblers"
+  ],
+  "sales_signal": "4.6★, ~14K ratings, ~10K bought/month (asinsight), #2 Insulated Tumblers (Rocketium)",
+  "short_score": 8,
+  "kw": "Owala SmoothSip Slider",
+  "post": "https://www.yaypicks.com/2026/12/owala-smoothsip-slider-review-spill.html",
+  "job": "jobs/2026-12-04-owala-smoothsip-slider",
+  "amazon": "https://www.amazon.com/dp/B0DF472VMZ?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 133,
+  "date": "2026-12-04",
+  "category": "Beauty",
+  "sub": "Hair Care",
+  "name": "Briogeo Don't Despair, Repair! Deep Conditioning Mask, 8 oz",
+  "asin": "B00J4R760C",
+  "asin_sources": [
+   "desertcart.co.za/products/8552694: ASIN B00J4R760C 'Briogeo Don't Despair, Repair! Deep Conditioning Mask' 8 oz, 4.4, 5,382 ratings, #22 Hair Treatment Masks",
+   "amazon.com/dp/B00J4R760C search snippet 'Briogeo Don't Despair, Repair! Deep Conditioning Mask' (+ amazon.sg/.it/.com.mx snippets same ASIN, 8 oz)"
+  ],
+  "sales_signal": "4.4★, ~5.4K ratings, #22 Hair Treatment Masks (desertcart snapshot); NBC Select/Who What Wear best overall",
+  "short_score": 7,
+  "kw": "Briogeo Don't Despair Repair mask",
+  "post": "https://www.yaypicks.com/2026/12/briogeo-dont-despair-repair-mask-silky.html",
+  "job": "jobs/2026-12-04-briogeo-dont-despair-repair-mask",
+  "amazon": "https://www.amazon.com/dp/B00J4R760C?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 134,
+  "date": "2026-12-04",
+  "category": "Tech",
+  "sub": "Gadgets & Smart Home",
+  "name": "Govee TV Backlight 3 Lite, 11.8 ft, for 55-65 inch TVs (H6099)",
+  "asin": "B0CHS2BGHY",
+  "asin_sources": [
+   "asinsight.com/report/US/govee-backlight #6: B0CHS2BGHY 'Govee TV Backlight 3 Lite, 11.8ft LED Strip Lights Sync with 55-65 Inch TVs' 4.5, ~10.4K, ~4K/month",
+   "desertcart.sg/products/707005952: ASIN B0CHS2BGHY 'Govee TV Backlight 3 Lite (Model H6099)' 55-65 in, 11.8 ft"
+  ],
+  "sales_signal": "4.5★, ~10.4K ratings, ~4K bought/month (asinsight 'govee-backlight' #6)",
+  "short_score": 8,
+  "kw": "Govee TV backlight",
+  "post": "https://www.yaypicks.com/2026/12/govee-tv-backlight-3-lite-movie-nights.html",
+  "job": "jobs/2026-12-04-govee-tv-backlight-3-lite",
+  "amazon": "https://www.amazon.com/dp/B0CHS2BGHY?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
  }
 ]
