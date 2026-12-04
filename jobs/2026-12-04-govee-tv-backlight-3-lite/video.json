@@ -26,5 +26,135 @@
  "images": {
   "kv": "img/kv.jpg",
   "hero": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    750,
+    760,
+    1500
+   ],
+   "to": [
+    750,
+    760,
+    1350
+   ],
+   "line": "Your TV can paint the wall behind it with the colors on screen, and it sets up in one evening.",
+   "hl": [
+    "paint",
+    "wall",
+    "colors",
+    "one",
+    "evening."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1050,
+    700,
+    760
+   ],
+   "to": [
+    1050,
+    700,
+    700
+   ],
+   "line": "Meet the Govee TV Backlight 3 Lite. A small camera reads your screen, and the LED strip mirrors its colors.",
+   "hl": [
+    "Govee",
+    "Backlight",
+    "3",
+    "Lite.",
+    "camera",
+    "mirrors"
+   ],
+   "badge": {
+    "big": "55–65\"",
+    "small": "TV size"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    720,
+    1010,
+    1150
+   ],
+   "to": [
+    720,
+    1020,
+    1050
+   ],
+   "line": "No HDMI box needed, so it works with streaming sticks, consoles and cable. Perfect for movie nights and gaming.",
+   "hl": [
+    "No",
+    "HDMI",
+    "box",
+    "movie",
+    "nights",
+    "gaming."
+   ],
+   "chips": [
+    "Movies",
+    "Gaming",
+    "Gifts"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "2.4",
+     "GHz Wi-Fi"
+    ],
+    [
+     "Flat",
+     "TVs only"
+    ],
+    [
+     "Size",
+     "check TV"
+    ]
+   ],
+   "note": "This version fits 55–65 inch TVs; other sizes sold separately.",
+   "line": "Quick tip: it needs two point four gigahertz Wi-Fi, works on flat TVs only, and this version fits fifty-five to sixty-five inch screens.",
+   "hl": [
+    "two",
+    "point",
+    "four",
+    "flat",
+    "fifty-five",
+    "sixty-five"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    750,
+    760,
+    1500
+   ],
+   "to": [
+    750,
+    760,
+    1500
+   ],
+   "line": "It's pick number one hundred thirty-four. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "thirty-four.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
