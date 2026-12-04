@@ -2784,5 +2784,49 @@
   "sub": "Gadgets & Smart Home",
   "kw": "Nelko P21 label maker",
   "batch": "sprint50"
+ },
+ {
+  "pick": 130,
+  "category": "Home & Kitchen",
+  "sub": "Drinkware & Coffee",
+  "name": "COSORI Electric Glass Kettle, 1.7 L (GK172-CO, Black)",
+  "asin": "B08PP48979",
+  "asin_sources": [
+   "asinsight.com/report/US/electric-kettle #1: B08PP48979 'Cosori Electric Kettle' 4.5, ~48.5K",
+   "desertcart.nz/products/262979844: ASIN B08PP48979, COSORI GK-172-CO glass kettle, #1 Electric Kettles; Chowhound/CoffeeXplore amazon.com/dp links"
+  ],
+  "amazon": "https://www.amazon.com/dp/B08PP48979?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/cosori-electric-kettle-review-fast-boil.html",
+  "job": "jobs/2026-12-04-cosori-glass-electric-kettle",
+  "sales_signal": "4.5★, ~48.5K ratings, asinsight \"electric-kettle\" #1; desertcart #1 Electric Kettles",
+  "short_score": 7,
+  "kw": "cosori electric kettle",
+  "date": "2026-12-04",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false,
+  "batch": "sprint50"
+ },
+ {
+  "pick": 131,
+  "category": "Home & Kitchen",
+  "sub": "Home Care & Comfort",
+  "name": "Shark S1000 Steam Mop for Sealed Hard Floors (2 Dirt Grip Pads)",
+  "asin": "B0768ZC23W",
+  "asin_sources": [
+   "asinsight.com/report/US/steam-mop #9: B0768ZC23W 'Shark Steam Mop for Sealed Hard Floors with 2 Dirt Grip pads' 4.4, ~19.5K",
+   "desertcart.co.th/products/103791746: Shark S1000 Steam Mop, ASIN B0768ZC23W"
+  ],
+  "amazon": "https://www.amazon.com/dp/B0768ZC23W?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/shark-steam-mop-review-s1000-for-sticky.html",
+  "job": "jobs/2026-12-04-shark-steam-mop",
+  "sales_signal": "4.4★, ~19.5K ratings, asinsight \"steam-mop\" #9",
+  "short_score": 7,
+  "kw": "shark steam mop",
+  "date": "2026-12-04",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false,
+  "batch": "sprint50"
  }
 ]
