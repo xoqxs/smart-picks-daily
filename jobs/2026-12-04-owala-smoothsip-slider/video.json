@@ -1,0 +1,30 @@
+{
+ "slug": "2026-12-04-owala-smoothsip-slider",
+ "pick": 132,
+ "category": "Home & Kitchen",
+ "asin": "B0DF472VMZ",
+ "name": "Owala SmoothSip Slider 12 oz",
+ "credit": "Image: Owala (Peach of Mind shown; linked color is Vanilla Bean)",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   650,
+   650,
+   1300
+  ],
+  "headline": "Coffee That Won't Spill",
+  "sub": "Leakproof slider lid · Hot up to 6 hours",
+  "badge": {
+   "text": "12 oz",
+   "xy": [
+    640,
+    1080
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "hero": "img/kv.jpg"
+ }
+}

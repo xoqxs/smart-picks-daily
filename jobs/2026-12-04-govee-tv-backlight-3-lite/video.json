@@ -1,0 +1,30 @@
+{
+ "slug": "2026-12-04-govee-tv-backlight-3-lite",
+ "pick": 134,
+ "category": "Tech",
+ "asin": "B0CHS2BGHY",
+ "name": "Govee TV Backlight 3 Lite",
+ "credit": "Image: Govee",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   750,
+   760,
+   1380
+  ],
+  "headline": "TV Lights That Sync",
+  "sub": "Colors follow your screen · No HDMI box",
+  "badge": {
+   "text": "55–65\"",
+   "xy": [
+    640,
+    1100
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "hero": "img/kv.jpg"
+ }
+}

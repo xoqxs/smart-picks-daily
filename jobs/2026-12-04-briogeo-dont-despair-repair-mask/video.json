@@ -1,0 +1,30 @@
+{
+ "slug": "2026-12-04-briogeo-dont-despair-repair-mask",
+ "pick": 133,
+ "category": "Beauty",
+ "asin": "B00J4R760C",
+ "name": "Briogeo Don't Despair, Repair! Mask",
+ "credit": "Image: Briogeo",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1020,
+   1640
+  ],
+  "headline": "Silky Hair in 10 Minutes",
+  "sub": "Weekly deep conditioner · All hair types",
+  "badge": {
+   "text": "8 oz",
+   "xy": [
+    680,
+    380
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "hero": "img/kv.jpg"
+ }
+}
