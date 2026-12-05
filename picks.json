@@ -3006,5 +3006,68 @@
   "short_date": null,
   "in_weekly": false,
   "batch": "sprint50"
+ },
+ {
+  "pick": 140,
+  "date": "2026-12-05",
+  "category": "Beauty",
+  "sub": "Skincare",
+  "name": "Clinique Dramatically Different Moisturizing Lotion+ with Pump (4.2 fl oz / 125 ml)",
+  "asin": "B00CVZ3NJ2",
+  "asin_sources": [
+   "asinsight.com/report/US/clinique #4: B00CVZ3NJ2 'Clinique Dramatically Different Moisturizing Lotion+ | Hydra…' 4.7, ~19.9K",
+   "desertcart.us/products/907930: ASIN B00CVZ3NJ2 'Dramatically Different Moisturizing Lotion+' 125 ml with pump"
+  ],
+  "sales_signal": "4.7★, ~19.9K ratings, ~8K bought/month (asinsight 'clinique' #4, 'clinique-lotion')",
+  "short_score": 7,
+  "kw": "Clinique Dramatically Different Moisturizing Lotion",
+  "post": "https://www.yaypicks.com/2026/12/clinique-dramatically-different.html",
+  "job": "jobs/2026-12-05-clinique-dramatically-different-lotion",
+  "amazon": "https://www.amazon.com/dp/B00CVZ3NJ2?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 141,
+  "date": "2026-12-05",
+  "category": "Tech",
+  "sub": "Headphones & Speakers",
+  "name": "soundcore Boom 2 Portable Bluetooth Speaker, 80W (A3138, Black)",
+  "asin": "B0CQ53RVTW",
+  "asin_sources": [
+   "asinsight.com/report/US/bluetooth-speaker #7: B0CQ53RVTW 'Soundcore Boom 2 By Anker, Outdoor Speaker, 80W, Subwoofer…' 4.6, ~8.1K",
+   "desertcart.com.cy/products/613250244: ASIN B0CQ53RVTW 'soundcore Boom 2 by Anker' Black"
+  ],
+  "sales_signal": "4.6★, ~8.1K ratings (asinsight 'bluetooth-speaker' #7)",
+  "short_score": 8,
+  "kw": "soundcore boom 2",
+  "post": "https://www.yaypicks.com/2026/12/soundcore-boom-2-review-80w-bass-that.html",
+  "job": "jobs/2026-12-05-soundcore-boom-2",
+  "amazon": "https://www.amazon.com/dp/B0CQ53RVTW?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 142,
+  "date": "2026-12-05",
+  "category": "Home & Kitchen",
+  "sub": "Kitchen Appliances",
+  "name": "Chefman Compact 2-Quart Mini Air Fryer RJ38-2T (Black)",
+  "asin": "B0DC11YH4J",
+  "asin_sources": [
+   "asinsight.com/report/US/chefman #2: B0DC11YH4J 'CHEFMAN 2 Qt Mini Air Fryer – Digital Space-Saving…' 4.5, ~29.6K",
+   "applegreenshop.com Chefman RJ38-2T-BLACK review: ASIN B0DC11YH4J + manuals.plus/asin/B0DC11YH4J 'CHEFMAN 2 Qt Mini Digital Air Fryer (RJ38-2T-BLACK)'"
+  ],
+  "sales_signal": "4.5★, ~29.6K ratings (asinsight 'chefman' #2)",
+  "short_score": 8,
+  "kw": "chefman 2 qt air fryer",
+  "post": "https://www.yaypicks.com/2026/12/chefman-2-qt-air-fryer-review-big.html",
+  "job": "jobs/2026-12-05-chefman-2qt-air-fryer",
+  "amazon": "https://www.amazon.com/dp/B0DC11YH4J?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
  }
 ]
