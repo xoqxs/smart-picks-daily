@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-stila-stay-all-day-liner",
+ "pick": 145,
+ "category": "Beauty",
+ "asin": "B0031NNE56",
+ "name": "stila Stay All Day Waterproof Liquid Eye Liner (Intense Black)",
+ "credit": "Image: stila",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   2000
+  ],
+  "headline": "Wings That Stay Put",
+  "sub": "Waterproof · Felt tip · Smudge-proof",
+  "badge": {
+   "text": "CULT FAV",
+   "xy": [
+    100,
+    400
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

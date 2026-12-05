@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-black-decker-coffee-grinder",
+ "pick": 144,
+ "category": "Home & Kitchen",
+ "asin": "B07Z8G97PY",
+ "name": "BLACK+DECKER One Touch Coffee Grinder (CBG110S)",
+ "credit": "Image: BLACK+DECKER",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1900
+  ],
+  "headline": "One-Touch Coffee Grinder",
+  "sub": "Coffee · Spices · Herbs",
+  "badge": {
+   "text": "1 PRESS",
+   "xy": [
+    560,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

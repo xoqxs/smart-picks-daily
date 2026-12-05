@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-apple-watch-usb-c-charger",
+ "pick": 146,
+ "category": "Tech",
+ "asin": "B0CHX5CS34",
+ "name": "Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)",
+ "credit": "Image: Apple",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1900
+  ],
+  "headline": "Fast Apple Watch Charger",
+  "sub": "Snap-on · USB-C · Fast charge",
+  "badge": {
+   "text": "USB-C",
+   "xy": [
+    640,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

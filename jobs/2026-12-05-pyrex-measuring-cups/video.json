@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-pyrex-measuring-cups",
+ "pick": 143,
+ "category": "Home & Kitchen",
+ "asin": "B00M2J7PCI",
+ "name": "Pyrex 3-Piece Glass Measuring Cup Set (1, 2 & 4 Cup)",
+ "credit": "Image: Pyrex",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   2000
+  ],
+  "headline": "Pyrex Measuring Cups",
+  "sub": "1, 2 & 4 cup · glass · microwave safe",
+  "badge": {
+   "text": "3-PC",
+   "xy": [
+    700,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
