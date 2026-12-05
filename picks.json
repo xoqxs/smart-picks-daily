@@ -3153,5 +3153,68 @@
   "short": null,
   "short_date": null,
   "in_weekly": false
+ },
+ {
+  "pick": 147,
+  "date": "2026-12-05",
+  "category": "Home & Kitchen",
+  "sub": "Cookware & Kitchen Tools",
+  "name": "Mueller Pro Chopper 8-Blade Vegetable Chopper (White Sand/Grey)",
+  "asin": "B08N9Q24M9",
+  "asin_sources": [
+   "asinsight.com/report/US/vegetable-chopper #3: B08N9Q24M9 'Mueller The Real Original Pro Chopper since 2013 Vegetable Chopper Mandoline Slicer, 8 Blade… (10 in 1)' 4.5, ~33.3K",
+   "desertcart.tw/cmn/products/248405660: ASIN B08N9Q24M9 'Mueller The Real Original Pro Chopper' 8 blades with container"
+  ],
+  "sales_signal": "4.5★, ~33.3K ratings (asinsight 'vegetable-chopper' #3)",
+  "short_score": 8,
+  "kw": "mueller vegetable chopper",
+  "post": "https://www.yaypicks.com/2026/12/mueller-vegetable-chopper-review-8.html",
+  "job": "jobs/2026-12-05-mueller-pro-chopper",
+  "amazon": "https://www.amazon.com/dp/B08N9Q24M9?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 148,
+  "date": "2026-12-05",
+  "category": "Beauty",
+  "sub": "Hair Care",
+  "name": "Redken All Soft Shampoo (33.8 fl oz / 1 L)",
+  "asin": "B0007X749U",
+  "asin_sources": [
+   "asinsight.com/report/US/redken #2: B0007X749U 'REDKEN All Soft Shampoo - Moisturizes & Hydrates Dry Hair…' 4.6, ~26.5K",
+   "desertcart.nl/products/2405676: ASIN B0007X749U 'Redken All Soft Shampoo' 33.8 fl oz (+ intl. Amazon snippets 1000 ml)"
+  ],
+  "sales_signal": "4.6★, ~26.5K ratings (asinsight 'redken' #2; salon brand)",
+  "short_score": 6,
+  "kw": "redken all soft shampoo",
+  "post": "https://www.yaypicks.com/2026/12/redken-all-soft-shampoo-liter-of.html",
+  "job": "jobs/2026-12-05-redken-all-soft-shampoo",
+  "amazon": "https://www.amazon.com/dp/B0007X749U?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 149,
+  "date": "2026-12-05",
+  "category": "Tech",
+  "sub": "Gadgets & Smart Home",
+  "name": "Anker Zolo Power Bank 10K 30W, Built-In USB-C Cable (A1688, Black)",
+  "asin": "B0CZ9M6X8Q",
+  "asin_sources": [
+   "asinsight.com/report/US/power-bank #7: B0CZ9M6X8Q 'Anker Portable Charger, 10,000mAh 30W Power Bank, USB-C in and Out…' 4.5, ~26.3K",
+   "electroconnect.in SKU B0CZ9M6X8Q = Anker Zolo Power Bank (10K, 30W) A1688 + notebookcheck.net launch article linking B0CZ9M6X8Q"
+  ],
+  "sales_signal": "4.5★, ~26.3K ratings (asinsight 'power-bank' #7)",
+  "short_score": 7,
+  "kw": "anker zolo power bank",
+  "post": "https://www.yaypicks.com/2026/12/anker-zolo-power-bank-10k-review-cable.html",
+  "job": "jobs/2026-12-05-anker-zolo-10k",
+  "amazon": "https://www.amazon.com/dp/B0CZ9M6X8Q?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
  }
 ]
