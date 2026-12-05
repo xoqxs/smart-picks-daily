@@ -13,7 +13,7 @@
    1900
   ],
   "headline": "Mini Air Fryer Magic",
-  "sub": "2 qt · up to 400°F · shake reminder",
+  "sub": "2 qt \u00b7 up to 400\u00b0F \u00b7 shake reminder",
   "badge": {
    "text": "2-QT",
    "xy": [
@@ -21,9 +21,140 @@
     1110
    ]
   },
-  "button": "See it on Amazon →"
+  "button": "See it on Amazon \u2192"
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    1000,
+    2000
+   ],
+   "to": [
+    980,
+    960,
+    1700
+   ],
+   "line": "Want crispy fries for one without giving up half your counter? This little air fryer slides right under your cabinets.",
+   "hl": [
+    "crispy",
+    "fries",
+    "one",
+    "counter?",
+    "under",
+    "cabinets."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    930,
+    440,
+    1150
+   ],
+   "to": [
+    930,
+    440,
+    1000
+   ],
+   "line": "Meet the Chefman Compact Air Fryer: a two-quart square basket and simple touch controls that go up to four hundred degrees.",
+   "hl": [
+    "Chefman",
+    "Compact",
+    "two-quart",
+    "square",
+    "four",
+    "hundred"
+   ],
+   "badge": {
+    "big": "2",
+    "small": "quart"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    920,
+    1020,
+    900
+   ],
+   "to": [
+    920,
+    1020,
+    780
+   ],
+   "line": "It's sized for one or two people. Great for dorm rooms, small kitchens, or a second fryer just for sides.",
+   "hl": [
+    "one",
+    "two",
+    "dorm",
+    "small",
+    "kitchens,",
+    "sides."
+   ],
+   "chips": [
+    "Dorms",
+    "Small homes",
+    "Side dishes"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "Single",
+     "layer"
+    ],
+    [
+     "Shake",
+     "at the beep"
+    ],
+    [
+     "Start",
+     "short"
+    ]
+   ],
+   "note": "Basket is dishwasher-safe, per Chefman.",
+   "line": "Quick tip: keep food in a single layer, toss it when the shake reminder beeps, and start with a shorter time, then add more.",
+   "hl": [
+    "single",
+    "layer,",
+    "shake",
+    "reminder",
+    "shorter",
+    "time,"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    1000,
+    1000,
+    2000
+   ],
+   "to": [
+    1000,
+    1000,
+    2000
+   ],
+   "line": "It's pick number one hundred forty-two. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "forty-two.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
