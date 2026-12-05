@@ -13,7 +13,7 @@
    2000
   ],
   "headline": "Dice Onions in Seconds",
-  "sub": "8 blades · 7.5-cup container · Easy to clean",
+  "sub": "8 blades \u00b7 7.5-cup container \u00b7 Easy to clean",
   "badge": {
    "text": "8 blades",
    "xy": [
@@ -21,9 +21,139 @@
     1110
    ]
   },
-  "button": "See it on Amazon →"
+  "button": "See it on Amazon \u2192"
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    1060,
+    2000
+   ],
+   "to": [
+    980,
+    1000,
+    1700
+   ],
+   "line": "Half an onion, one press, and it's diced. No tears, no fancy knife skills, no mess on the counter.",
+   "hl": [
+    "onion,",
+    "one",
+    "press,",
+    "diced.",
+    "tears,"
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    900,
+    820,
+    1200
+   ],
+   "to": [
+    900,
+    820,
+    1050
+   ],
+   "line": "Meet the Mueller Pro Chopper: eight stainless steel blades and a seven-and-a-half cup container that catches every piece.",
+   "hl": [
+    "Mueller",
+    "Pro",
+    "Chopper:",
+    "eight",
+    "blades",
+    "container"
+   ],
+   "badge": {
+    "big": "8",
+    "small": "blades"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1620,
+    820,
+    760
+   ],
+   "to": [
+    1620,
+    820,
+    660
+   ],
+   "line": "Swap the blades to dice, slice, julienne or grate. Great for meal preppers, salad lovers and small kitchens.",
+   "hl": [
+    "dice,",
+    "slice,",
+    "grate.",
+    "meal",
+    "preppers,",
+    "salad"
+   ],
+   "chips": [
+    "Meal prep",
+    "Salads",
+    "Small homes"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "Chunk",
+     "firm veg"
+    ],
+    [
+     "Press",
+     "one motion"
+    ],
+    [
+     "Fork",
+     "clears grid"
+    ]
+   ],
+   "note": "Top-rack dishwasher safe, per Mueller.",
+   "line": "Quick tip: cut firm veggies like carrots into chunks first, press in one firm motion, and clear the grid with the included cleaning fork.",
+   "hl": [
+    "chunks",
+    "one",
+    "firm",
+    "motion,",
+    "cleaning",
+    "fork."
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    1000,
+    1060,
+    2000
+   ],
+   "to": [
+    1000,
+    1060,
+    2000
+   ],
+   "line": "It's pick number one hundred forty-seven. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "forty-seven.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
