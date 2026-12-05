@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-anker-zolo-10k",
+ "pick": 149,
+ "category": "Tech",
+ "asin": "B0CZ9M6X8Q",
+ "name": "Anker Zolo Power Bank 10K 30W (A1688)",
+ "credit": "Image: Anker",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1150,
+   1900
+  ],
+  "headline": "Cable Built Right In",
+  "sub": "10,000mAh · 30W USB-C · 3 outputs",
+  "badge": {
+   "text": "30W",
+   "xy": [
+    720,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

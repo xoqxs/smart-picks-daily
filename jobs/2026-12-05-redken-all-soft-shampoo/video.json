@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-redken-all-soft-shampoo",
+ "pick": 148,
+ "category": "Beauty",
+ "asin": "B0007X749U",
+ "name": "Redken All Soft Shampoo (33.8 fl oz / 1 L)",
+ "credit": "Image: Redken",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   2000
+  ],
+  "headline": "Soft Hair, Liter Size",
+  "sub": "Argan oil · For dry, brittle hair · 1 L",
+  "badge": {
+   "text": "1 liter",
+   "xy": [
+    690,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

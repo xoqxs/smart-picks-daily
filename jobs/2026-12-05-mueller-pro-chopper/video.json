@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-mueller-pro-chopper",
+ "pick": 147,
+ "category": "Home & Kitchen",
+ "asin": "B08N9Q24M9",
+ "name": "Mueller Pro Chopper 8-Blade Vegetable Chopper",
+ "credit": "Image: Mueller",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1013,
+   2000
+  ],
+  "headline": "Dice Onions in Seconds",
+  "sub": "8 blades · 7.5-cup container · Easy to clean",
+  "badge": {
+   "text": "8 blades",
+   "xy": [
+    560,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
