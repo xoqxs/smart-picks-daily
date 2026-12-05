@@ -2940,5 +2940,71 @@
   "short_date": null,
   "in_weekly": false,
   "batch": "sprint50"
+ },
+ {
+  "pick": 137,
+  "date": "2026-12-05",
+  "category": "Beauty",
+  "sub": "Skincare",
+  "name": "Dermalogica Daily Microfoliant (0.45 oz travel size)",
+  "asin": "B001VMJSCW",
+  "asin_sources": [
+   "asinsight.com/report/US/dermalogica: B001VMJSCW 'Dermalogica Daily Microfoliant, Brightening Face Exfoliator' 4.6, ~13.6K",
+   "desertcart.co.th/products/666334401: ASIN B001VMJSCW 'Dermalogica Daily Microfoliant' (0.45 Ounce)"
+  ],
+  "sales_signal": "4.6★, ~13.6K ratings (asinsight 'dermalogica' top list)",
+  "short_score": 7,
+  "kw": "dermalogica daily microfoliant",
+  "post": "https://www.yaypicks.com/2026/12/dermalogica-daily-microfoliant-review-1.html",
+  "job": "jobs/2026-12-05-dermalogica-daily-microfoliant",
+  "amazon": "https://www.amazon.com/dp/B001VMJSCW?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false,
+  "batch": "sprint50"
+ },
+ {
+  "pick": 138,
+  "date": "2026-12-05",
+  "category": "Home & Kitchen",
+  "sub": "Kitchen Appliances",
+  "name": "Braun MultiQuick 5 Immersion Hand Blender (MQ505)",
+  "asin": "B01EA5ZI2U",
+  "asin_sources": [
+   "asinsight.com/report/US/immersion-blender: B01EA5ZI2U 'Braun MultiQuick 5 Immersion Hand Blender with Dual Speed + …' 4.6, ~6K",
+   "desertcart.nl/products/28934217: ASIN B01EA5ZI2U 'Braun MultiQuick 5 Immersion Hand Blender (MQ505)'"
+  ],
+  "sales_signal": "4.6★, ~6K ratings (asinsight 'immersion-blender' top 8); brand US store shows out of stock",
+  "short_score": 7,
+  "kw": "braun multiquick 5 immersion blender",
+  "post": "https://www.yaypicks.com/2026/12/braun-multiquick-5-immersion-blender.html",
+  "job": "jobs/2026-12-05-braun-multiquick-5",
+  "amazon": "https://www.amazon.com/dp/B01EA5ZI2U?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false,
+  "batch": "sprint50"
+ },
+ {
+  "pick": 139,
+  "date": "2026-12-05",
+  "category": "Tech",
+  "sub": "Gadgets & Smart Home",
+  "name": "Govee RGBIC Floor Lamp Basic (H6076, Black)",
+  "asin": "B099WTN2TR",
+  "asin_sources": [
+   "asinsight.com/report/US/floor-lamp #1: B099WTN2TR 'Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp' 4.4, ~11.2K",
+   "desertcart.nz/products/365389905: ASIN B099WTN2TR 'Govee RGBIC Floor Lamp Basic' model H6076A"
+  ],
+  "sales_signal": "4.4★, ~11.2K ratings (asinsight 'floor-lamp' #1)",
+  "short_score": 8,
+  "kw": "govee floor lamp",
+  "post": "https://www.yaypicks.com/2026/12/govee-floor-lamp-basic-review-smart.html",
+  "job": "jobs/2026-12-05-govee-floor-lamp-basic",
+  "amazon": "https://www.amazon.com/dp/B099WTN2TR?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false,
+  "batch": "sprint50"
  }
 ]
