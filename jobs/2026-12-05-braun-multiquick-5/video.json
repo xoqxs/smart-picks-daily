@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-braun-multiquick-5",
+ "pick": 138,
+ "category": "Home & Kitchen",
+ "asin": "B01EA5ZI2U",
+ "name": "Braun MultiQuick 5 Immersion Hand Blender (MQ505)",
+ "credit": "Image: Braun",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   760,
+   760,
+   1440
+  ],
+  "headline": "Silky Soup in Seconds",
+  "sub": "Low splash · Whisk included · Easy clean",
+  "badge": {
+   "text": "350W",
+   "xy": [
+    620,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

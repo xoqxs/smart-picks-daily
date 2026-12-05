@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-govee-floor-lamp-basic",
+ "pick": 139,
+ "category": "Tech",
+ "asin": "B099WTN2TR",
+ "name": "Govee RGBIC Floor Lamp Basic (H6076, Black)",
+ "credit": "Image: Govee",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   750,
+   760,
+   1460
+  ],
+  "headline": "Glow Up Any Corner",
+  "sub": "Music sync · 85+ scenes · Alexa & Google",
+  "badge": {
+   "text": "1000 LM",
+   "xy": [
+    560,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

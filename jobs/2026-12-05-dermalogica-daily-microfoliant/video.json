@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-dermalogica-daily-microfoliant",
+ "pick": 137,
+ "category": "Beauty",
+ "asin": "B001VMJSCW",
+ "name": "Dermalogica Daily Microfoliant (0.45 oz)",
+ "credit": "Image: Dermalogica",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1060,
+   1940
+  ],
+  "headline": "One-Minute Glow Polish",
+  "sub": "Rice powder · Gentle daily · Travel-proof",
+  "badge": {
+   "text": "0.45 OZ",
+   "xy": [
+    560,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
