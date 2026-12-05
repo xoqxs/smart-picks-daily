@@ -3069,5 +3069,89 @@
   "short": null,
   "short_date": null,
   "in_weekly": false
+ },
+ {
+  "pick": 143,
+  "date": "2026-12-05",
+  "category": "Home & Kitchen",
+  "sub": "Cookware & Kitchen Tools",
+  "name": "Pyrex 3-Piece Glass Measuring Cup Set (1, 2 & 4 Cup)",
+  "asin": "B00M2J7PCI",
+  "asin_sources": [
+   "asinsight.com/report/US/measuring-cups #1: B00M2J7PCI 'Pyrex Essentials (3-Pack) Glass Measuring Cups Set, (1, 2 & ...' 4.8, ~61K",
+   "bestreviews.com/articles/kitchen/utensils-tools/kitchen--best-glass-measuring-cup: 'Pyrex Three-Piece Glass Measuring Cup Set' (1, 2, 4 cup) -> amazon.com/dp/B00M2J7PCI"
+  ],
+  "sales_signal": "4.8★, ~61K ratings (asinsight 'measuring-cups' #1; BestReviews top glass measuring cup pick)",
+  "short_score": 7,
+  "kw": "pyrex measuring cups",
+  "post": "https://www.yaypicks.com/2026/12/pyrex-measuring-cups-review-3-piece-set.html",
+  "job": "jobs/2026-12-05-pyrex-measuring-cups",
+  "amazon": "https://www.amazon.com/dp/B00M2J7PCI?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 144,
+  "date": "2026-12-05",
+  "category": "Home & Kitchen",
+  "sub": "Drinkware & Coffee",
+  "name": "BLACK+DECKER One Touch Coffee Grinder CBG110S (Stainless Steel)",
+  "asin": "B07Z8G97PY",
+  "asin_sources": [
+   "asinsight.com/report/US/spice-grinder #3: B07Z8G97PY 'BLACK+DECKER One Touch Coffee Grinder, 2/3 Cup Coffee Bean C...' 4.6, ~19K",
+   "desertcart.dk/products/173869915: ASIN B07Z8G97PY 'BLACK+DECKER One Touch Coffee Grinder' model CBG110S (+ manuals.plus/asin/B07Z8G97PY CBG110S)"
+  ],
+  "sales_signal": "4.6★, ~19K ratings (asinsight 'spice-grinder' #3)",
+  "short_score": 7,
+  "kw": "black and decker coffee grinder",
+  "post": "https://www.yaypicks.com/2026/12/black-and-decker-coffee-grinder-one.html",
+  "job": "jobs/2026-12-05-black-decker-coffee-grinder",
+  "amazon": "https://www.amazon.com/dp/B07Z8G97PY?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 145,
+  "date": "2026-12-05",
+  "category": "Beauty",
+  "sub": "Makeup",
+  "name": "stila Stay All Day Waterproof Liquid Eye Liner (Intense Black)",
+  "asin": "B0031NNE56",
+  "asin_sources": [
+   "asinsight.com/report/US/eyeliner: B0031NNE56 'stila Waterproof Liquid Eye Liner, Stay All Day Makeup with ...' 4.4, ~34K",
+   "camelcamelcamel.com/product/B0031NNE56 (search snippet) 'stila Stay All Day® Liquid Eye Liner'; amazon.fr/.se/.sg search snippets same ASIN 'Intense Black'"
+  ],
+  "sales_signal": "4.4★, ~34K ratings (asinsight 'eyeliner' top 8; premium brand)",
+  "short_score": 7,
+  "kw": "stila stay all day liquid eyeliner",
+  "post": "https://www.yaypicks.com/2026/12/stila-stay-all-day-liquid-eyeliner.html",
+  "job": "jobs/2026-12-05-stila-stay-all-day-liner",
+  "amazon": "https://www.amazon.com/dp/B0031NNE56?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 146,
+  "date": "2026-12-05",
+  "category": "Tech",
+  "sub": "Gadgets & Smart Home",
+  "name": "Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)",
+  "asin": "B0CHX5CS34",
+  "asin_sources": [
+   "asinsight.com/report/US/apple-watch-charger: B0CHX5CS34 'Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)' 4.8, ~3.2K",
+   "desertcart.sg/products/560761866: ASIN B0CHX5CS34 'Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)' MT0H3AM/A (+ ithinkdiff.com roundup link)"
+  ],
+  "sales_signal": "4.8★, ~3.2K ratings (asinsight 'apple-watch-charger' top 8, only genuine Apple item)",
+  "short_score": 6,
+  "kw": "apple watch fast charger",
+  "post": "https://www.yaypicks.com/2026/12/apple-watch-fast-charger-review-usb-c.html",
+  "job": "jobs/2026-12-05-apple-watch-usb-c-charger",
+  "amazon": "https://www.amazon.com/dp/B0CHX5CS34?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
  }
 ]
