@@ -13,7 +13,7 @@
    1180
   ],
   "headline": "Big Bass That Floats",
-  "sub": "80W · up to 24H playtime · IPX7",
+  "sub": "80W \u00b7 up to 24H playtime \u00b7 IPX7",
   "badge": {
    "text": "80W",
    "xy": [
@@ -21,9 +21,139 @@
     1110
    ]
   },
-  "button": "See it on Amazon →"
+  "button": "See it on Amazon \u2192"
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    750,
+    720,
+    1450
+   ],
+   "to": [
+    760,
+    720,
+    1150
+   ],
+   "line": "Want backyard-party bass from a speaker you can carry one-handed? This one even floats in the pool.",
+   "hl": [
+    "backyard-party",
+    "bass",
+    "one-handed?",
+    "floats",
+    "pool."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    700,
+    760,
+    1000
+   ],
+   "to": [
+    700,
+    760,
+    860
+   ],
+   "line": "Meet the soundcore Boom 2: a built-in subwoofer and BassUp mode that pushes it from sixty to eighty watts.",
+   "hl": [
+    "soundcore",
+    "Boom",
+    "subwoofer",
+    "BassUp",
+    "sixty",
+    "eighty"
+   ],
+   "badge": {
+    "big": "80W",
+    "small": "with BassUp"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1170,
+    730,
+    640
+   ],
+   "to": [
+    1170,
+    730,
+    520
+   ],
+   "line": "It's rated IPX7 with up to twenty-four hours of playtime, plus RGB lights that pulse with the beat.",
+   "hl": [
+    "IPX7",
+    "twenty-four",
+    "hours",
+    "RGB",
+    "lights",
+    "beat."
+   ],
+   "chips": [
+    "Pool days",
+    "Tailgates",
+    "Backyard"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "Bass",
+     "when it peaks"
+    ],
+    [
+     "Dim",
+     "the lights"
+    ],
+    [
+     "Seal",
+     "the port"
+    ]
+   ],
+   "note": "Battery rating is at 50% volume, BassUp and lights off, per soundcore.",
+   "line": "Quick tip: save BassUp for when the party peaks, dim the lights to stretch the battery, and close the port flap before it goes near water.",
+   "hl": [
+    "BassUp",
+    "peaks,",
+    "lights",
+    "battery,",
+    "port",
+    "water."
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    750,
+    720,
+    1450
+   ],
+   "to": [
+    750,
+    720,
+    1450
+   ],
+   "line": "It's pick number one hundred forty-one. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "forty-one.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
