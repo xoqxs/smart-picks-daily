@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-soundcore-boom-2",
+ "pick": 141,
+ "category": "Tech",
+ "asin": "B0CQ53RVTW",
+ "name": "soundcore Boom 2 Portable Bluetooth Speaker, 80W (Black)",
+ "credit": "Image: soundcore",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   750,
+   680,
+   1180
+  ],
+  "headline": "Big Bass That Floats",
+  "sub": "80W · up to 24H playtime · IPX7",
+  "badge": {
+   "text": "80W",
+   "xy": [
+    700,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

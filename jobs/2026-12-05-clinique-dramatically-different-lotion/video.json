@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-clinique-dramatically-different-lotion",
+ "pick": 140,
+ "category": "Beauty",
+ "asin": "B00CVZ3NJ2",
+ "name": "Clinique Dramatically Different Moisturizing Lotion+ (4.2 oz)",
+ "credit": "Image: Clinique",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   2000
+  ],
+  "headline": "The Iconic Yellow Lotion",
+  "sub": "Fast-absorbing · fragrance-free · 4.2 oz pump",
+  "badge": {
+   "text": "Cult Fave",
+   "xy": [
+    530,
+    1120
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

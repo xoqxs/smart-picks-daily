@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-05-chefman-2qt-air-fryer",
+ "pick": 142,
+ "category": "Home & Kitchen",
+ "asin": "B0DC11YH4J",
+ "name": "Chefman Compact 2-Quart Air Fryer RJ38-2T (Black)",
+ "credit": "Image: Chefman",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1900
+  ],
+  "headline": "Mini Air Fryer Magic",
+  "sub": "2 qt · up to 400°F · shake reminder",
+  "badge": {
+   "text": "2-QT",
+   "xy": [
+    680,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
