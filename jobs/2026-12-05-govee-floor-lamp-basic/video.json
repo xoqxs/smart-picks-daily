@@ -13,7 +13,7 @@
    1460
   ],
   "headline": "Glow Up Any Corner",
-  "sub": "Music sync · 85+ scenes · Alexa & Google",
+  "sub": "Music sync \u00b7 85+ scenes \u00b7 Alexa & Google",
   "badge": {
    "text": "1000 LM",
    "xy": [
@@ -21,9 +21,141 @@
     1110
    ]
   },
-  "button": "See it on Amazon →"
+  "button": "See it on Amazon \u2192"
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    750,
+    760,
+    1480
+   ],
+   "to": [
+    740,
+    760,
+    1250
+   ],
+   "line": "Got a dark, empty corner? One slim pole can wash your whole wall in color.",
+   "hl": [
+    "dark,",
+    "corner?",
+    "slim",
+    "pole",
+    "wall",
+    "color."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    400,
+    720,
+    800
+   ],
+   "to": [
+    395,
+    730,
+    720
+   ],
+   "line": "Meet the Govee RGBIC Floor Lamp Basic: up to one thousand lumens, with sections that glow different colors at once.",
+   "hl": [
+    "Govee",
+    "RGBIC",
+    "Floor",
+    "Lamp",
+    "thousand",
+    "lumens,",
+    "different",
+    "colors"
+   ],
+   "badge": {
+    "big": "1000 LM",
+    "small": "RGBIC segments"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1205,
+    780,
+    440
+   ],
+   "to": [
+    1205,
+    780,
+    400
+   ],
+   "line": "Pick from eighty-five plus scenes in the app, sync it to your music, or just ask Alexa or Google.",
+   "hl": [
+    "eighty-five",
+    "scenes",
+    "music,",
+    "Alexa",
+    "Google."
+   ],
+   "chips": [
+    "Movie night",
+    "Gaming",
+    "Parties"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "Wall",
+     "aim it there"
+    ],
+    [
+     "2.4G",
+     "Wi-Fi setup"
+    ],
+    [
+     "App",
+     "for scenes"
+    ]
+   ],
+   "note": "Made for mood lighting; for reading light, look at Govee's Floor Lamp 2.",
+   "line": "Quick tip: aim the light at the wall to soften glare, connect it on two-point-four gigahertz Wi-Fi, and use the app for scenes and timers.",
+   "hl": [
+    "wall",
+    "glare,",
+    "two-point-four",
+    "Wi-Fi,",
+    "scenes",
+    "timers."
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    750,
+    760,
+    1480
+   ],
+   "to": [
+    750,
+    760,
+    1480
+   ],
+   "line": "It's pick number one hundred thirty-nine. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "thirty-nine.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
