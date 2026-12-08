@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-08-keurig-k-express",
+ "pick": 153,
+ "category": "Home & Kitchen",
+ "asin": "B09715G57M",
+ "name": "Keurig K-Express Single Serve Coffee Maker",
+ "credit": "Image: Keurig",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1900
+  ],
+  "headline": "Fresh Coffee in 1 Minute",
+  "sub": "Strong button · 3 cup sizes · slim fit",
+  "badge": {
+   "text": "1 MIN",
+   "xy": [
+    640,
+    400
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

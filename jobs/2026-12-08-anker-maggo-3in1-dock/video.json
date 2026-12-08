@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-08-anker-maggo-3in1-dock",
+ "pick": 154,
+ "category": "Tech",
+ "asin": "B0DDQ71B9P",
+ "name": "Anker MagGo 3-in-1 Charging Station (Dock)",
+ "credit": "Image: Anker",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   750,
+   750,
+   1460
+  ],
+  "headline": "3 Devices, 1 Tidy Dock",
+  "sub": "iPhone · Apple Watch · AirPods",
+  "badge": {
+   "text": "QI2",
+   "xy": [
+    660,
+    420
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
