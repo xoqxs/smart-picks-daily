@@ -13,7 +13,7 @@
    1400
   ],
   "headline": "4-Minute Hair Rescue",
-  "sub": "No rinse · Leave-in · All hair types",
+  "sub": "No rinse \u00b7 Leave-in \u00b7 All hair types",
   "badge": {
    "text": "4 MIN",
    "xy": [
@@ -21,9 +21,143 @@
     380
    ]
   },
-  "button": "See it on Amazon →"
+  "button": "See it on Amazon \u2192"
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    825,
+    1560,
+    1550
+   ],
+   "to": [
+    870,
+    1560,
+    1350
+   ],
+   "line": "Bleached, colored or heat-styled hair? This mask takes just four minutes, and you never rinse it out.",
+   "hl": [
+    "Bleached,",
+    "colored",
+    "heat-styled",
+    "four",
+    "minutes,",
+    "never",
+    "rinse"
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    640,
+    1640,
+    1150
+   ],
+   "to": [
+    660,
+    1640,
+    1050
+   ],
+   "line": "Meet the K18 Leave-In Molecular Repair Hair Mask, built around the brand's patented K18 peptide.",
+   "hl": [
+    "K18",
+    "Leave-In",
+    "Molecular",
+    "Repair",
+    "patented",
+    "peptide."
+   ],
+   "badge": {
+    "big": "4 MIN",
+    "small": "leave-in, no rinse"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    730,
+    1480,
+    1450
+   ],
+   "to": [
+    690,
+    1480,
+    1350
+   ],
+   "line": "K18 says it works on all hair types, and it's color-safe, vegan and cruelty-free.",
+   "hl": [
+    "all",
+    "hair",
+    "types,",
+    "color-safe,",
+    "vegan",
+    "cruelty-free."
+   ],
+   "chips": [
+    "All hair",
+    "Color-safe",
+    "Vegan"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "1-3",
+     "pumps"
+    ],
+    [
+     "4 MIN",
+     "then style"
+    ],
+    [
+     "Ends",
+     "to roots"
+    ]
+   ],
+   "note": "K18 suggests it for 4 to 6 washes, then as needed.",
+   "line": "Quick tip: shampoo, towel-dry, then work one to three pumps from ends to roots. Wait four minutes and style as usual.",
+   "hl": [
+    "towel-dry,",
+    "one",
+    "three",
+    "pumps",
+    "ends",
+    "roots.",
+    "four",
+    "minutes"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    825,
+    1560,
+    1550
+   ],
+   "to": [
+    825,
+    1560,
+    1550
+   ],
+   "line": "It's pick number one hundred fifty-one. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "fifty-one.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
