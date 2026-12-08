@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-08-tile-mate",
+ "pick": 152,
+ "category": "Tech",
+ "asin": "B0D63657GY",
+ "name": "Tile Mate (2024) Bluetooth Tracker",
+ "credit": "Image: Tile",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   900,
+   600,
+   1050
+  ],
+  "headline": "Never Lose Your Keys",
+  "sub": "iPhone + Android · 100dB ring · No charging",
+  "badge": {
+   "text": "KEYS",
+   "xy": [
+    660,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-08-ember-mug-2",
+ "pick": 150,
+ "category": "Home & Kitchen",
+ "asin": "B07NQPYGYD",
+ "name": "Ember Mug 2 (10 oz, White)",
+ "credit": "Image: Ember",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   820,
+   740,
+   1180
+  ],
+  "headline": "Hot to the Last Sip",
+  "sub": "10 oz · 120–145°F · All-day coaster",
+  "badge": {
+   "text": "SMART",
+   "xy": [
+    600,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

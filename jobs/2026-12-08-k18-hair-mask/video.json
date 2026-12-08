@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-08-k18-hair-mask",
+ "pick": 151,
+ "category": "Beauty",
+ "asin": "B09HR5KSR8",
+ "name": "K18 Leave-In Molecular Repair Hair Mask",
+ "credit": "Image: K18",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   825,
+   1380,
+   1400
+  ],
+  "headline": "4-Minute Hair Rescue",
+  "sub": "No rinse · Leave-in · All hair types",
+  "badge": {
+   "text": "4 MIN",
+   "xy": [
+    640,
+    380
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
