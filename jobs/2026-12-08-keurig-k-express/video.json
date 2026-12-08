@@ -25,5 +25,138 @@
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    1000,
+    2000
+   ],
+   "to": [
+    1000,
+    980,
+    1800
+   ],
+   "line": "Coffee before you've even found your keys? This slim pod brewer fills a full mug in about a minute, reviewers report.",
+   "hl": [
+    "slim",
+    "full",
+    "mug",
+    "about",
+    "a",
+    "minute,"
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1100,
+    1000,
+    1450
+   ],
+   "to": [
+    1150,
+    1020,
+    1350
+   ],
+   "line": "Meet the Keurig K-Express: three cup sizes, a forty-two ounce removable tank, and a Strong button for a bolder cup.",
+   "hl": [
+    "Keurig",
+    "K-Express:",
+    "three",
+    "cup",
+    "sizes,",
+    "forty-two",
+    "ounce",
+    "Strong"
+   ],
+   "badge": {
+    "big": "3 SIZES",
+    "small": "8, 10 or 12 oz"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    960,
+    1260,
+    1450
+   ],
+   "to": [
+    980,
+    1250,
+    1400
+   ],
+   "line": "At under five inches wide, it slips onto dorm desks, office shelves and small apartment counters.",
+   "hl": [
+    "under",
+    "five",
+    "inches",
+    "dorm",
+    "office",
+    "apartment"
+   ],
+   "chips": [
+    "Dorms",
+    "Offices",
+    "Apartments"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "GOOD TO KNOW",
+   "boxes": [
+    [
+     "TRAY",
+     "slides out"
+    ],
+    [
+     "BOLD",
+     "Strong button"
+    ],
+    [
+     "K-CUP",
+     "pods"
+    ]
+   ],
+   "note": "Works with K-Cup pods from hundreds of brands.",
+   "line": "Good to know: slide out the drip tray and most travel mugs fit underneath. Want it bolder? Just press Strong.",
+   "hl": [
+    "drip",
+    "tray",
+    "travel",
+    "mugs",
+    "bolder?",
+    "Strong."
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    1000,
+    1000,
+    2000
+   ],
+   "to": [
+    1000,
+    1000,
+    2000
+   ],
+   "line": "It's pick number one hundred fifty-three. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "fifty-three.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
