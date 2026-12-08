@@ -3216,5 +3216,68 @@
   "short": null,
   "short_date": null,
   "in_weekly": false
+ },
+ {
+  "pick": 150,
+  "date": "2026-12-08",
+  "category": "Home & Kitchen",
+  "sub": "Drinkware & Coffee",
+  "name": "Ember Temperature Control Smart Mug 2, 10 oz (White)",
+  "asin": "B07NQPYGYD",
+  "asin_sources": [
+   "asinsight.com/report/US/ember-smart-mug #8: B07NQPYGYD Ember Smart Mug 2, 10 oz, white, 4.3, 20.8K ratings (also #10 in /report/US/ember-cup)",
+   "camelcamelcamel.com/product/B07NQPYGYD title 'Ember Temperature Control Smart Mug 2, 10 Oz, App-Controlled Heated Coffee Mug … White' (search result)"
+  ],
+  "sales_signal": "4.3★, ~20.8K ratings (asinsight 'ember-smart-mug': Mug 2 versions #3/#4/#8)",
+  "short_score": 7,
+  "kw": "ember mug 2",
+  "post": "https://www.yaypicks.com/2026/12/ember-mug-2-review-hot-coffee-to-very.html",
+  "job": "jobs/2026-12-08-ember-mug-2",
+  "amazon": "https://www.amazon.com/dp/B07NQPYGYD?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 151,
+  "date": "2026-12-08",
+  "category": "Beauty",
+  "sub": "Hair Care",
+  "name": "K18 Leave-In Molecular Repair Hair Mask (15 mL / 0.5 fl oz)",
+  "asin": "B09HR5KSR8",
+  "asin_sources": [
+   "asinsight.com/report/US/k18-hair-mask #1: B09HR5KSR8 K18 Leave-In Molecular Repair Hair Mask, 4.3, 28.1K ratings, ~40K/mo",
+   "desertcart.co.th/products/403388424 K18 Leave-In Molecular Repair Hair Mask 15 ml, ASIN B09HR5KSR8 (+ amazon dp snippet '0.5 Fl Oz')"
+  ],
+  "sales_signal": "4.3★, ~28.1K ratings, ~40K bought/month (asinsight 'k18-hair-mask' #1)",
+  "short_score": 8,
+  "kw": "k18 hair mask",
+  "post": "https://www.yaypicks.com/2026/12/k18-hair-mask-review-4-minutes-to.html",
+  "job": "jobs/2026-12-08-k18-hair-mask",
+  "amazon": "https://www.amazon.com/dp/B09HR5KSR8?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
+ },
+ {
+  "pick": 152,
+  "date": "2026-12-08",
+  "category": "Tech",
+  "sub": "Gadgets & Smart Home",
+  "name": "Tile by Life360 Mate (2024) Bluetooth Tracker, 1-Pack (Black)",
+  "asin": "B0D63657GY",
+  "asin_sources": [
+   "asinsight.com/report/US/key-finder #4: B0D63657GY 'Life360 Tile Bluetooth Tracker, 1 Pack (Black)' 4.3, ~15.2K",
+   "search snippets amazon.com/dp/B0D63657GY 'Life360 Tile – Bluetooth Tracker… 1-Pack (Black)' + amazon.sg/dp/B0D63657GY 'Tile by Life360 Mate (2024)… Pack of 1 (Black)'"
+  ],
+  "sales_signal": "4.3★, ~15.2K ratings (asinsight 'key-finder' #4)",
+  "short_score": 7,
+  "kw": "tile mate",
+  "post": "https://www.yaypicks.com/2026/12/tile-mate-review-find-your-keys-fast-on.html",
+  "job": "jobs/2026-12-08-tile-mate",
+  "amazon": "https://www.amazon.com/dp/B0D63657GY?tag=desksetuppi07-20",
+  "short": null,
+  "short_date": null,
+  "in_weekly": false
  }
 ]
