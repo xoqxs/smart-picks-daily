@@ -3279,5 +3279,47 @@
   "short": null,
   "short_date": null,
   "in_weekly": false
+ },
+ {
+  "pick": 153,
+  "date": "2026-12-08",
+  "category": "Home & Kitchen",
+  "sub": "Kitchen Appliances",
+  "name": "Keurig K-Express Single Serve K-Cup Pod Coffee Maker, 3 Brew Sizes, Strong Button, 42oz Removable Reservoir (Black)",
+  "asin": "B09715G57M",
+  "asin_sources": [
+   "asinsight.com/report/US/keurig-k-express #8: B09715G57M 'Keurig K-Express Single Serve K-Cup Pod Coffee Maker, 3 Brew Sizes, Strong Button Feature, 42oz Removable Reservoir, Black' 4.4, ~47.1K, ~9K/mo (https://www.asinsight.com/report/US/keurig-k-express)",
+   "desertcart.tw/products/351547085-k-express: ASIN B09715G57M 'Keurig K-Express Coffee Maker, Single Serve K-Cup Pod Coffee Brewer', Color Black, 4.4, 44,135 ratings, #1 in Single-Serve Brewers (https://www.desertcart.tw/products/351547085-k-express)"
+  ],
+  "amazon": "https://www.amazon.com/dp/B09715G57M?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/keurig-k-express-review-bold-coffee-in.html",
+  "job": "jobs/2026-12-08-keurig-k-express",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.4★, ~47.1K ratings, ~9K/mo (asinsight 'keurig-k-express' #8, top Keurig brewer in list); #1 in Single-Serve Brewers (desertcart.tw)",
+  "short_score": 8,
+  "kw": "keurig k express",
+  "in_weekly": false
+ },
+ {
+  "pick": 154,
+  "date": "2026-12-08",
+  "category": "Tech",
+  "sub": "Gadgets & Smart Home",
+  "name": "Anker MagGo Wireless Charging Station (3-in-1, Dock Stand), Qi2 15W, A25M4 (Black)",
+  "asin": "B0DDQ71B9P",
+  "asin_sources": [
+   "desertcart: 'Anker MagGo Wireless Charging Station (3-in-1, Dock Stand)', ASIN B0DDQ71B9P, model A25M4, Black – https://www.desertcart.com.cy/products/703151723-anker-magsafe-charger-compatible-maggo-3-in-1-charging-station",
+   "Slickdeals: 'Anker MagGo 3-in-1 Charging Station Qi2 15W Magnetic Wireless Charger Dock Stand' – Black link amazon.com/...B0DDQ71B9P (White = B0DDQ84Q3S) – https://slickdeals.net/f/18543943-anker-maggo-3-in-1-charging-station-qi2-certified-15w-magnetic-wireless-charger-dock-stand-63"
+  ],
+  "amazon": "https://www.amazon.com/dp/B0DDQ71B9P?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/anker-maggo-3-in-1-station-review-one.html",
+  "job": "jobs/2026-12-08-anker-maggo-3in1-dock",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.6★, ~2.4K ratings (asinsight 'anker maggo wireless charging station' #5; '3 in 1 charging station' #5, 4.6★/2.3K)",
+  "short_score": 7,
+  "kw": "Anker MagGo 3-in-1 charging station",
+  "in_weekly": false
  }
 ]
