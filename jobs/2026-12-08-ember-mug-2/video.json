@@ -25,5 +25,139 @@
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    750,
+    750,
+    1500
+   ],
+   "to": [
+    800,
+    760,
+    1300
+   ],
+   "line": "Ever find your coffee stone cold after one quick email? This mug keeps every sip at the exact temperature you choose.",
+   "hl": [
+    "stone",
+    "cold",
+    "every",
+    "sip",
+    "exact",
+    "temperature"
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    820,
+    760,
+    1150
+   ],
+   "to": [
+    830,
+    770,
+    1050
+   ],
+   "line": "Meet the Ember Mug two: a ten ounce smart mug you can set anywhere from one-twenty to one-forty-five degrees in the app.",
+   "hl": [
+    "Ember",
+    "Mug",
+    "two:",
+    "ten",
+    "ounce",
+    "one-twenty",
+    "one-forty-five"
+   ],
+   "badge": {
+    "big": "120–145°F",
+    "small": "set it in the app"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    780,
+    800,
+    1250
+   ],
+   "to": [
+    790,
+    820,
+    1150
+   ],
+   "line": "It's made for slow sippers, remote workers and anyone who keeps leaving a half-full cup on their desk.",
+   "hl": [
+    "slow",
+    "sippers,",
+    "remote",
+    "workers",
+    "half-full",
+    "cup"
+   ],
+   "chips": [
+    "Slow sippers",
+    "Remote work",
+    "Gift idea"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "GOOD TO KNOW",
+   "boxes": [
+    [
+     "1.5 HR",
+     "on battery"
+    ],
+    [
+     "DOCK",
+     "all day"
+    ],
+    [
+     "HAND",
+     "wash only"
+    ]
+   ],
+   "note": "Pour it hot: it keeps drinks warm, it doesn't reheat cold ones.",
+   "line": "Good to know: about an hour and a half on battery, all day on its coaster. Dry the base before docking, and pour your drink hot.",
+   "hl": [
+    "hour",
+    "and",
+    "a",
+    "half",
+    "all",
+    "day",
+    "Dry",
+    "hot."
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    750,
+    750,
+    1500
+   ],
+   "to": [
+    750,
+    750,
+    1500
+   ],
+   "line": "It's pick number one hundred fifty. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "fifty.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
