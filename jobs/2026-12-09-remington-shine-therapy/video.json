@@ -25,5 +25,138 @@
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    975,
+    2000
+   ],
+   "to": [
+    1000,
+    975,
+    1960
+   ],
+   "line": "Frizz before a holiday party? This flat iron is ready to style in about fifteen seconds.",
+   "hl": [
+    "Frizz",
+    "holiday",
+    "party?",
+    "fifteen",
+    "seconds."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    640,
+    700,
+    1000
+   ],
+   "to": [
+    620,
+    710,
+    900
+   ],
+   "line": "Meet the Remington Shine Therapy, with one-inch ceramic plates infused with argan oil and keratin.",
+   "hl": [
+    "Remington",
+    "Shine",
+    "Therapy,",
+    "one-inch",
+    "argan",
+    "oil",
+    "keratin."
+   ],
+   "badge": {
+    "big": "450°F",
+    "small": "max heat setting"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1200,
+    1060,
+    1000
+   ],
+   "to": [
+    1150,
+    1040,
+    900
+   ],
+   "line": "It goes from three hundred to four fifty degrees, with a temperature lock and automatic shut-off.",
+   "hl": [
+    "three",
+    "hundred",
+    "four",
+    "fifty",
+    "temperature",
+    "lock",
+    "shut-off."
+   ],
+   "chips": [
+    "Temp lock",
+    "Auto shut-off",
+    "LED display"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "DRY",
+     "hair only"
+    ],
+    [
+     "LOW",
+     "start here"
+    ],
+    [
+     "1",
+     "smooth pass"
+    ]
+   ],
+   "note": "Use a heat protectant first.",
+   "line": "Quick tip: use it on fully dry hair with a heat protectant. Start low, and glide once through small sections.",
+   "hl": [
+    "fully",
+    "dry",
+    "heat",
+    "protectant.",
+    "low,",
+    "once",
+    "small"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    1000,
+    975,
+    2000
+   ],
+   "to": [
+    1000,
+    975,
+    2000
+   ],
+   "line": "It's pick number one hundred fifty-eight. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "fifty-eight.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
