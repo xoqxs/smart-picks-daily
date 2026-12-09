@@ -3321,5 +3321,68 @@
   "short_score": 7,
   "kw": "Anker MagGo 3-in-1 charging station",
   "in_weekly": false
+ },
+ {
+  "pick": 155,
+  "date": "2026-12-09",
+  "category": "Home & Kitchen",
+  "sub": "Kitchen Appliances",
+  "name": "Chef Preserve Compact Vacuum Sealer for Food (Sealer + 30 Reusable Bags)",
+  "asin": "B0D3ZBFMW6",
+  "asin_sources": [
+   "asinsight: 'Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + ...', ASIN B0D3ZBFMW6 – https://asinsight.com/report/US/vacuum-sealer",
+   "KitchenwareSets review links amazon.com/dp/B0D3ZBFMW6 as 'Chef Preserve Compact Vacuum Sealer for Food' (30 bags) – https://kitchenwaresets.com/chef-preserve-compact-vacuum-sealer-review/ (also basketprice.com B0D3ZBFMW6)"
+  ],
+  "amazon": "https://www.amazon.com/dp/B0D3ZBFMW6?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/chef-preserve-vacuum-sealer-airtight.html",
+  "job": "jobs/2026-12-09-chef-preserve-vacuum-sealer",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.6★, ~15K ratings (asinsight 'vacuum-sealer' #2; ~8K+/month per Of Zen and Computing)",
+  "short_score": 8,
+  "kw": "chef preserve vacuum sealer",
+  "in_weekly": false
+ },
+ {
+  "pick": 156,
+  "date": "2026-12-09",
+  "category": "Home & Kitchen",
+  "sub": "Kitchen Appliances",
+  "name": "Presto 04863 PopLite Hot Air Popcorn Popper (Built-In Measuring Cup / Butter Melter)",
+  "asin": "B01G7DM3G2",
+  "asin_sources": [
+   "asinsight: 'Presto 04863 Poplite Hot Air Popcorn Popper - Built-In Measuring Cup +...', ASIN B01G7DM3G2 – https://asinsight.com/report/US/popcorn-maker",
+   "desertcart: 'The Presto 04863 Poplite Hot Air Popcorn Popper', ASIN B01G7DM3G2 – https://www.desertcart.com.cy/products/36393996-04863-poplite-hot-air-popcorn-popper-built-in-measuring-cup"
+  ],
+  "amazon": "https://www.amazon.com/dp/B01G7DM3G2?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/presto-poplite-review-18-cups-of.html",
+  "job": "jobs/2026-12-09-presto-poplite",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.4★, ~54.5K ratings (asinsight 'popcorn-maker' #7)",
+  "short_score": 8,
+  "kw": "Presto PopLite review",
+  "in_weekly": false
+ },
+ {
+  "pick": 157,
+  "date": "2026-12-09",
+  "category": "Tech",
+  "sub": "Headphones & Speakers",
+  "name": "soundcore P20i True Wireless Earbuds (A3949, Black)",
+  "asin": "B0BTYCRJSS",
+  "asin_sources": [
+   "asinsight: 'Soundcore by Anker P20i True Wireless Earbuds, with Big Bass, 30H Play...', ASIN B0BTYCRJSS – https://asinsight.com/report/US/earbuds",
+   "desertcart: 'Soundcore by Anker P20i True Wireless Earbuds', Black, ASIN B0BTYCRJSS – https://www.desertcart.sg/products/528494622-by-anker-p20i-true-wireless-earbuds-10mm-drivers-with-big"
+  ],
+  "amazon": "https://www.amazon.com/dp/B0BTYCRJSS?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/soundcore-p20i-review-big-bass-earbuds.html",
+  "job": "jobs/2026-12-09-soundcore-p20i",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.4★, ~113K ratings (asinsight 'earbuds' #5)",
+  "short_score": 7,
+  "kw": "soundcore p20i review",
+  "in_weekly": false
  }
 ]
