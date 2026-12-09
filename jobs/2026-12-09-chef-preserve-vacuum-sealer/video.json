@@ -13,7 +13,7 @@
    1900
   ],
   "headline": "Airtight Leftovers in 5 Seconds",
-  "sub": "Cordless · Drawer-size · 30 reusable bags",
+  "sub": "Cordless \u00b7 Drawer-size \u00b7 30 reusable bags",
   "badge": {
    "text": "5 SEC",
    "xy": [
@@ -21,9 +21,133 @@
     380
    ]
   },
-  "button": "See it on Amazon →"
+  "button": "See it on Amazon \u2192"
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    1000,
+    1900
+   ],
+   "to": [
+    1000,
+    980,
+    1780
+   ],
+   "line": "Half-used peppers, berries and leftovers, sealed airtight in about five seconds.",
+   "hl": [
+    "airtight",
+    "five",
+    "seconds."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    780,
+    700,
+    1300
+   ],
+   "to": [
+    780,
+    680,
+    1200
+   ],
+   "line": "This is the Chef Preserve Compact Vacuum Sealer. One button pulls the air out, then it shuts off on its own.",
+   "hl": [
+    "Chef",
+    "Preserve",
+    "One",
+    "button",
+    "shuts",
+    "off"
+   ],
+   "badge": {
+    "big": "5 SEC",
+    "small": "one-button seal"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    1390,
+    1400
+   ],
+   "to": [
+    1000,
+    1400,
+    1300
+   ],
+   "line": "It's cordless and charges over USB, and this kit comes with thirty reusable bags in quart and two-quart sizes.",
+   "hl": [
+    "cordless",
+    "USB,",
+    "thirty",
+    "reusable"
+   ],
+   "chips": [
+    "Cordless",
+    "USB charge",
+    "30 bags"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "ZIP",
+     "then seal"
+    ],
+    [
+     "COLD",
+     "freeze soup"
+    ],
+    [
+     "REUSE",
+     "BPA-free bags"
+    ]
+   ],
+   "note": "Not made for liquids: freeze them first.",
+   "line": "Quick tip: close the zipper before you press. It isn't made for liquids, so freeze soups and sauces first, then seal.",
+   "hl": [
+    "zipper",
+    "liquids,",
+    "freeze",
+    "first,"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    1000,
+    1000,
+    1900
+   ],
+   "to": [
+    1000,
+    1000,
+    1900
+   ],
+   "line": "It's pick number one hundred fifty-five. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "fifty-five.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
