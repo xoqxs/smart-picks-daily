@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-09-chef-preserve-vacuum-sealer",
+ "pick": 155,
+ "category": "Home & Kitchen",
+ "asin": "B0D3ZBFMW6",
+ "name": "Chef Preserve Compact Vacuum Sealer",
+ "credit": "Image: Chef Preserve",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1050,
+   1900
+  ],
+  "headline": "Airtight Leftovers in 5 Seconds",
+  "sub": "Cordless · Drawer-size · 30 reusable bags",
+  "badge": {
+   "text": "5 SEC",
+   "xy": [
+    640,
+    380
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

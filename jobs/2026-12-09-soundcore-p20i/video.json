@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-09-soundcore-p20i",
+ "pick": 157,
+ "category": "Tech",
+ "asin": "B0BTYCRJSS",
+ "name": "soundcore P20i Wireless Earbuds",
+ "credit": "Image: soundcore",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   998,
+   1000,
+   1980
+  ],
+  "headline": "Big Bass, 30-Hour Earbuds",
+  "sub": "10mm drivers · IPX5 · 22 EQ presets",
+  "badge": {
+   "text": "30H",
+   "xy": [
+    640,
+    380
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

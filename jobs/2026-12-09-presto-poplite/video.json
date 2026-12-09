@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-09-presto-poplite",
+ "pick": 156,
+ "category": "Home & Kitchen",
+ "asin": "B01G7DM3G2",
+ "name": "Presto PopLite Hot Air Popper",
+ "credit": "Image: Presto",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1960
+  ],
+  "headline": "18 Cups of Popcorn in Minutes",
+  "sub": "No oil needed · Melts butter · Wipes clean",
+  "badge": {
+   "text": "18 CUP",
+   "xy": [
+    90,
+    1090
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
