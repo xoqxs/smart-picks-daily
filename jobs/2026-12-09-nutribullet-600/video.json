@@ -25,5 +25,134 @@
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    885,
+    708,
+    1650
+   ],
+   "to": [
+    885,
+    700,
+    1560
+   ],
+   "line": "Breakfast in about a minute, blended right in the cup you drink from.",
+   "hl": [
+    "Breakfast",
+    "minute,",
+    "cup",
+    "drink"
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    885,
+    830,
+    960
+   ],
+   "to": [
+    885,
+    820,
+    880
+   ],
+   "line": "Meet the NutriBullet six hundred, a compact six-hundred-watt personal blender with a twenty-four ounce cup.",
+   "hl": [
+    "NutriBullet",
+    "six",
+    "hundred,",
+    "twenty-four",
+    "ounce"
+   ],
+   "badge": {
+    "big": "600W",
+    "small": "motor base"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    885,
+    520,
+    1000
+   ],
+   "to": [
+    885,
+    540,
+    940
+   ],
+   "line": "No buttons to learn. Press down to blend, then swap the blade for the to-go lid.",
+   "hl": [
+    "No",
+    "buttons",
+    "Press",
+    "down",
+    "to-go",
+    "lid."
+   ],
+   "chips": [
+    "Press down",
+    "To-go lid",
+    "Small base"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "LIQ",
+     "goes first"
+    ],
+    [
+     "MAX",
+     "line, no more"
+    ],
+    [
+     "1",
+     "minute runs"
+    ]
+   ],
+   "note": "Made for smoothies, not plain ice.",
+   "line": "Quick tip: add liquid first, stay under the max line, and blend in short runs. It's made for smoothies, not crushing plain ice.",
+   "hl": [
+    "liquid",
+    "first,",
+    "max",
+    "line,",
+    "short",
+    "not",
+    "ice."
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    885,
+    708,
+    1650
+   ],
+   "to": [
+    885,
+    708,
+    1650
+   ],
+   "line": "It's pick number one hundred sixty. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "sixty.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
