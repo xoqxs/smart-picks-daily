@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-09-remington-shine-therapy",
+ "pick": 158,
+ "category": "Beauty",
+ "asin": "B09GKY436P",
+ "name": "Remington Shine Therapy 1\" Flat Iron",
+ "credit": "Image: Remington",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1990
+  ],
+  "headline": "Sleek, Glossy Hair in Minutes",
+  "sub": "15-sec heat-up · Argan & keratin plates · Up to 450°F",
+  "badge": {
+   "text": "1 INCH",
+   "xy": [
+    90,
+    1090
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

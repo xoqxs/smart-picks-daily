@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-09-beautyblender-original",
+ "pick": 159,
+ "category": "Beauty",
+ "asin": "B07VBNQ367",
+ "name": "Beautyblender Original Sponge",
+ "credit": "Image: Beautyblender",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1990
+  ],
+  "headline": "Flawless Base in a Few Bounces",
+  "sub": "Streak-free finish · Wastes less makeup · Lasts for months",
+  "badge": {
+   "text": "CULT",
+   "xy": [
+    90,
+    380
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

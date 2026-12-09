@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-09-nutribullet-600",
+ "pick": 160,
+ "category": "Home & Kitchen",
+ "asin": "B07CTBHQZK",
+ "name": "NutriBullet 600 Personal Blender",
+ "credit": "Image: NutriBullet",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   885,
+   708,
+   1400
+  ],
+  "headline": "Smoothies in 60 Seconds",
+  "sub": "Blend in the cup · Cap & go · Tiny footprint",
+  "badge": {
+   "text": "600W",
+   "xy": [
+    90,
+    1090
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
