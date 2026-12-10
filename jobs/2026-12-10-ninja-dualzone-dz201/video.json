@@ -1,0 +1,17 @@
+{
+ "slug": "2026-12-10-ninja-dualzone-dz201",
+ "pick": 166,
+ "category": "Home & Kitchen",
+ "asin": "B089TQWJKK",
+ "name": "Ninja Foodi DualZone 8-Qt Air Fryer (DZ201)",
+ "credit": "Image: Ninja",
+ "pin": {
+  "image": "kv",
+  "crop": [900, 900, 1800],
+  "headline": "Two Baskets. Whole Dinner, Done Together.",
+  "sub": "8 qt · 6-in-1 · Smart Finish & Match Cook",
+  "badge": {"text": "8 QT", "xy": [660, 1100]},
+  "button": "See it on Amazon →"
+ },
+ "images": {"kv": "img/kv.jpg"}
+}
