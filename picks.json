@@ -3536,5 +3536,47 @@
   "short_score": 8,
   "kw": "jbl flip 7",
   "in_weekly": false
+ },
+ {
+  "pick": 165,
+  "date": "2026-12-10",
+  "category": "Beauty",
+  "sub": "Makeup",
+  "name": "Drunk Elephant D-Bronzi Sunshine Drops – Bronzing Color Serum Drops (30 ml / 1 fl oz)",
+  "asin": "B07DXLBZGF",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/glow-recipe): B07DXLBZGF 'Drunk Elephant D-Bronzi Sunshine Drops - Bronzing Color Serum Drops', 4.6★, ~5.2K ratings – https://www.asinsight.com/report/US/glow-recipe",
+   "desertcart.sn product page details table 'ASIN | B07DXLBZGF', 'Drunk Elephant D-Bronzi Sunshine Drops', 4.6★ 4,931 reviews – https://www.desertcart.sn/products/73577333-d-bronzi-sunshine-drops-bronzing-color-serum-drops-clean-clinical"
+  ],
+  "amazon": "https://www.amazon.com/dp/B07DXLBZGF?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/drunk-elephant-d-bronzi-instant-glow-in.html",
+  "job": "jobs/2026-12-10-drunk-elephant-d-bronzi",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.6★, ~5K ratings; asinsight 'glow-recipe' top 10 (premium beauty, Drunk Elephant)",
+  "short_score": 7,
+  "kw": "drunk elephant d-bronzi",
+  "in_weekly": false
+ },
+ {
+  "pick": 166,
+  "date": "2026-12-10",
+  "category": "Home & Kitchen",
+  "sub": "Kitchen Appliances",
+  "name": "Ninja DZ201 Foodi 8 Quart 6-in-1 DualZone 2-Basket Air Fryer (Grey)",
+  "asin": "B089TQWJKK",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/ninja-air-fryer): #3 B089TQWJKK 'Ninja DZ201 Foodi 8 Quart 6-in-1 DualZone 2-Basket Air Fryer', 4.8★, ~25K ratings, ~6K/month – https://www.asinsight.com/report/US/ninja-air-fryer",
+   "Slickdeals threads link amazon.com/dp/B089TQWJKK for the Ninja DZ201 – https://slickdeals.net/f/17849649-119-99-8-qt-ninja-dz201-foodi-6-in-1-dualzone-2-basket-air-fryer-at-amazon , https://slickdeals.net/f/19394592-ninja-dz201-foodi-8-quart-6-in-1-dualzone-2-basket-air-fryer-with-2-independent-frying-baskets-match-cook-smart-finish-159-99"
+  ],
+  "amazon": "https://www.amazon.com/dp/B089TQWJKK?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/ninja-dual-basket-air-fryer-whole.html",
+  "job": "jobs/2026-12-10-ninja-dualzone-dz201",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.8★, ~25K ratings, ~6K bought/month; asinsight 'ninja-air-fryer' #3",
+  "short_score": 9,
+  "kw": "ninja dual basket air fryer",
+  "in_weekly": false
  }
 ]
