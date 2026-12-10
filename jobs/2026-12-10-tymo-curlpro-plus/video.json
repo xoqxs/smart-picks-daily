@@ -13,7 +13,7 @@
    1600
   ],
   "headline": "One Tap, Bouncy Curls for Long Hair",
-  "sub": "Auto-rotating · 3 heat settings · 8-second timer",
+  "sub": "Auto-rotating \u00b7 3 heat settings \u00b7 8-second timer",
   "badge": {
    "text": "1\" barrel",
    "xy": [
@@ -21,9 +21,144 @@
     1110
    ]
   },
-  "button": "See it on Amazon →"
+  "button": "See it on Amazon \u2192"
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    800,
+    800,
+    1600
+   ],
+   "to": [
+    800,
+    800,
+    1560
+   ],
+   "line": "Bouncy curls with one button, even if you've never mastered a curling wand.",
+   "hl": [
+    "Bouncy",
+    "curls",
+    "one",
+    "button,",
+    "never",
+    "mastered"
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    800,
+    1200,
+    900
+   ],
+   "to": [
+    810,
+    1205,
+    870
+   ],
+   "line": "This is the TYMO CurlPro Plus: a one-inch barrel that spins your hair for you, with a long heating zone made for long hair.",
+   "hl": [
+    "TYMO",
+    "CurlPro",
+    "Plus:",
+    "one-inch",
+    "spins",
+    "long",
+    "hair."
+   ],
+   "badge": {
+    "big": "1 IN",
+    "small": "auto-rotating"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1200,
+    1100,
+    600
+   ],
+   "to": [
+    1200,
+    1110,
+    560
+   ],
+   "line": "Pick one of three heat settings and a curl direction, tap, and an eight-second timer beeps when the curl is set.",
+   "hl": [
+    "three",
+    "heat",
+    "settings",
+    "curl",
+    "direction,",
+    "eight-second",
+    "beeps"
+   ],
+   "chips": [
+    "3 heats",
+    "Left/right",
+    "8s timer"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "1 IN",
+     "sections"
+    ],
+    [
+     "320F",
+     "fine hair"
+    ],
+    [
+     "TRY",
+     "a few"
+    ]
+   ],
+   "note": "Hair above the shoulders? Get the original CurlPro.",
+   "line": "Quick tip: use sections about one inch wide, start low heat on fine hair, and plan a few practice curls. If your hair is above the shoulders, the original CurlPro fits better.",
+   "hl": [
+    "one",
+    "inch",
+    "low",
+    "heat",
+    "practice",
+    "curls.",
+    "original",
+    "CurlPro"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    800,
+    800,
+    1600
+   ],
+   "to": [
+    800,
+    800,
+    1600
+   ],
+   "line": "It's pick number one hundred sixty-three. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "sixty-three.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
