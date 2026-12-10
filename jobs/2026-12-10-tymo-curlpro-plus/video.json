@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-10-tymo-curlpro-plus",
+ "pick": 163,
+ "category": "Beauty",
+ "asin": "B0DPZLWX8J",
+ "name": "TYMO CurlPro Plus Automatic Curling Iron",
+ "credit": "Image: TYMO",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   800,
+   800,
+   1600
+  ],
+  "headline": "One Tap, Bouncy Curls for Long Hair",
+  "sub": "Auto-rotating · 3 heat settings · 8-second timer",
+  "badge": {
+   "text": "1\" barrel",
+   "xy": [
+    560,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-10-bissell-little-green-mini",
+ "pick": 162,
+ "category": "Home & Kitchen",
+ "asin": "B0DJMP6T3N",
+ "name": "BISSELL Little Green Mini (4075)",
+ "credit": "Image: BISSELL",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   480,
+   690,
+   960
+  ],
+  "headline": "Spills Gone Before They Set",
+  "sub": "Couches · Rugs · Car seats · About 7 lbs",
+  "badge": {
+   "text": "7 lbs",
+   "xy": [
+    700,
+    360
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-10-jbl-flip-7",
+ "pick": 164,
+ "category": "Tech",
+ "asin": "B0DMV3BMGP",
+ "name": "JBL Flip 7 Portable Speaker (Black)",
+ "credit": "Image: JBL",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   802,
+   802,
+   1580
+  ],
+  "headline": "Big JBL Sound That Goes Anywhere",
+  "sub": "IP68 · Drop-proof · Up to 14 hrs + Playtime Boost",
+  "badge": {
+   "text": "IP68",
+   "xy": [
+    680,
+    1110
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

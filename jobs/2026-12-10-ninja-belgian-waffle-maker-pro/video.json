@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-10-ninja-belgian-waffle-maker-pro",
+ "pick": 161,
+ "category": "Home & Kitchen",
+ "asin": "B0B358VDZJ",
+ "name": "Ninja Belgian Waffle Maker Pro (BW1001)",
+ "credit": "Image: Ninja",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1060,
+   1900
+  ],
+  "headline": "Thick Belgian Waffles, Zero Drips",
+  "sub": "Pour from the top · 5 shades · Stands upright",
+  "badge": {
+   "text": "1\" deep",
+   "xy": [
+    640,
+    226
+   ]
+  },
+  "button": "See it on Amazon →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
