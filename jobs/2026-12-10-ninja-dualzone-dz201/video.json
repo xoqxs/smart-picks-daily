@@ -7,11 +7,158 @@
  "credit": "Image: Ninja",
  "pin": {
   "image": "kv",
-  "crop": [900, 900, 1800],
+  "crop": [
+   900,
+   900,
+   1800
+  ],
   "headline": "Two Baskets. Whole Dinner, Done Together.",
   "sub": "8 qt · 6-in-1 · Smart Finish & Match Cook",
-  "badge": {"text": "8 QT", "xy": [660, 1100]},
+  "badge": {
+   "text": "8 QT",
+   "xy": [
+    660,
+    1100
+   ]
+  },
   "button": "See it on Amazon →"
  },
- "images": {"kv": "img/kv.jpg"}
+ "images": {
+  "kv": "img/kv.jpg"
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    900,
+    900,
+    1700
+   ],
+   "to": [
+    900,
+    880,
+    1600
+   ],
+   "line": "Chicken and fries, two different temperatures, done at the exact same moment.",
+   "hl": [
+    "Chicken",
+    "fries,",
+    "two",
+    "same",
+    "moment."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    940,
+    830,
+    760
+   ],
+   "to": [
+    940,
+    820,
+    700
+   ],
+   "line": "This is the Ninja Foodi DualZone: eight quarts split into two four-quart baskets, each with its own heater and fan.",
+   "hl": [
+    "Ninja",
+    "Foodi",
+    "DualZone:",
+    "eight",
+    "quarts",
+    "two",
+    "heater",
+    "fan."
+   ],
+   "badge": {
+    "big": "8 QT",
+    "small": "2 baskets"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    830,
+    1170,
+    940
+   ],
+   "to": [
+    830,
+    1180,
+    880
+   ],
+   "line": "Smart Finish ends both baskets together. Match Cook copies one side to the other for a big batch.",
+   "hl": [
+    "Smart",
+    "Finish",
+    "together.",
+    "Match",
+    "Cook",
+    "big",
+    "batch."
+   ],
+   "chips": [
+    "Smart Finish",
+    "Match Cook",
+    "6 functions"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "1",
+     "layer only"
+    ],
+    [
+     "MID",
+     "shake it"
+    ],
+    [
+     "SOON",
+     "check it"
+    ]
+   ],
+   "note": "Big footprint, and no whole chicken.",
+   "line": "Quick tip: keep food in one layer, shake halfway, and check early the first few times. It's big on the counter, and the split baskets won't fit a whole chicken.",
+   "hl": [
+    "one",
+    "layer,",
+    "shake",
+    "halfway,",
+    "check",
+    "early",
+    "whole",
+    "chicken."
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    900,
+    900,
+    1700
+   ],
+   "to": [
+    900,
+    900,
+    1700
+   ],
+   "line": "It's pick number one hundred sixty-six. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "sixty-six.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
