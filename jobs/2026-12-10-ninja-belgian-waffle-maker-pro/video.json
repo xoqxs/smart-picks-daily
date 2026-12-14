@@ -13,7 +13,7 @@
    1900
   ],
   "headline": "Thick Belgian Waffles, Zero Drips",
-  "sub": "Pour from the top · 5 shades · Stands upright",
+  "sub": "Pour from the top \u00b7 5 shades \u00b7 Stands upright",
   "badge": {
    "text": "1\" deep",
    "xy": [
@@ -21,9 +21,142 @@
     226
    ]
   },
-  "button": "See it on Amazon →"
+  "button": "See it on Amazon \u2192"
  },
  "images": {
   "kv": "img/kv.jpg"
- }
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    980,
+    1950
+   ],
+   "to": [
+    1000,
+    980,
+    1800
+   ],
+   "line": "Thick Belgian waffles, and not one drop of batter on the counter.",
+   "hl": [
+    "Thick",
+    "Belgian",
+    "waffles,",
+    "not",
+    "one",
+    "drop"
+   ]
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    600,
+    1300
+   ],
+   "to": [
+    1000,
+    600,
+    1200
+   ],
+   "line": "Meet the Ninja Belgian Waffle Maker Pro. It stands upright, and you pour the batter in through a spout on top.",
+   "hl": [
+    "Ninja",
+    "Belgian",
+    "Waffle",
+    "Maker",
+    "Pro.",
+    "upright,",
+    "spout",
+    "top."
+   ],
+   "badge": {
+    "big": "1 IN",
+    "small": "deep waffles"
+   }
+  },
+  {
+   "type": "card",
+   "image": "kv",
+   "from": [
+    1000,
+    1560,
+    1150
+   ],
+   "to": [
+    1000,
+    1560,
+    1050
+   ],
+   "line": "Five shade settings, a special setting for brownie or cake batter, and a chime when it's done.",
+   "hl": [
+    "Five",
+    "shade",
+    "brownie",
+    "cake",
+    "chime"
+   ],
+   "chips": [
+    "5 shades",
+    "Specialty",
+    "Chime alert"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "CUP",
+     "pour it"
+    ],
+    [
+     "TOP",
+     "add fruit"
+    ],
+    [
+     "WIPE",
+     "clean"
+    ]
+   ],
+   "note": "Chunky mix-ins can block the spout.",
+   "line": "Quick tip: use the included pour cup, and add berries or chocolate chips on top, because chunky mix-ins can block the spout. Wipe it clean, no dishwasher.",
+   "hl": [
+    "pour",
+    "cup,",
+    "on",
+    "top,",
+    "block",
+    "spout.",
+    "Wipe"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "kv",
+   "from": [
+    1000,
+    980,
+    1950
+   ],
+   "to": [
+    1000,
+    980,
+    1950
+   ],
+   "line": "It's pick number one hundred sixty-one. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "sixty-one.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
