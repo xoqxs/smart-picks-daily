@@ -13,7 +13,7 @@
    1500
   ],
   "headline": "Roast Night, Zero Guesswork",
-  "sub": "Wireless probe · phone alerts · 24 h battery",
+  "sub": "Wireless probe \u00b7 phone alerts \u00b7 24 h battery",
   "badge": {
    "text": "NO WIRES",
    "xy": [
@@ -21,9 +21,144 @@
     600
    ]
   },
-  "button": "Read the review →"
+  "button": "Read the review \u2192"
  },
  "images": {
-  "kv": "img/kv.jpg"
- }
+  "kv": "img/kv.jpg",
+  "wide": "img/kv_wide.jpg"
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "image": "wide",
+   "from": [
+    1100,
+    769,
+    1790
+   ],
+   "to": [
+    1100,
+    769,
+    1700
+   ],
+   "line": "Stop opening the oven to poke at the roast. Let your phone tell you when dinner's ready.",
+   "hl": [
+    "Stop",
+    "opening",
+    "phone",
+    "dinner's",
+    "ready."
+   ]
+  },
+  {
+   "type": "card",
+   "image": "wide",
+   "from": [
+    850,
+    560,
+    960
+   ],
+   "to": [
+    860,
+    580,
+    900
+   ],
+   "line": "This is the MEATER Plus: a meat thermometer with no wires at all. One slim probe reads the meat and the heat around it.",
+   "hl": [
+    "MEATER",
+    "Plus:",
+    "no",
+    "wires",
+    "One",
+    "probe",
+    "meat",
+    "heat"
+   ],
+   "badge": {
+    "big": "2 IN 1",
+    "small": "meat + heat"
+   }
+  },
+  {
+   "type": "card",
+   "image": "wide",
+   "from": [
+    800,
+    860,
+    1000
+   ],
+   "to": [
+    800,
+    870,
+    960
+   ],
+   "line": "Oven, grill or smoker: pick your cut in the app, and it estimates your finish time. The wooden dock charges the probe, so it makes a great gift.",
+   "hl": [
+    "Oven,",
+    "grill",
+    "smoker:",
+    "app,",
+    "finish",
+    "time.",
+    "dock",
+    "gift."
+   ],
+   "chips": [
+    "Oven",
+    "Grill",
+    "Smoker"
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "QUICK TIP",
+   "boxes": [
+    [
+     "DEEP",
+     "past notch"
+    ],
+    [
+     "NEAR",
+     "keep dock"
+    ],
+    [
+     "HAND",
+     "wash only"
+    ]
+   ],
+   "note": "Made for thick cuts, not wings or thin burgers.",
+   "line": "Quick tip: push the probe in past the notch, and keep the dock close by. It's best for thick cuts, not wings or thin burgers.",
+   "hl": [
+    "past",
+    "notch,",
+    "dock",
+    "close",
+    "thick",
+    "cuts,"
+   ]
+  },
+  {
+   "type": "cta",
+   "image": "wide",
+   "from": [
+    900,
+    769,
+    1790
+   ],
+   "to": [
+    900,
+    769,
+    1790
+   ],
+   "line": "It's pick number one hundred seventy. Find the link on our channel, under Video Picks.",
+   "hl": [
+    "one",
+    "hundred",
+    "seventy.",
+    "channel,",
+    "Video",
+    "Picks."
+   ]
+  }
+ ]
 }
