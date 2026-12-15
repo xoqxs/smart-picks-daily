@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-15-meater-plus",
+ "pick": 170,
+ "category": "Home & Kitchen",
+ "asin": "B07H8WTFHW",
+ "name": "MEATER Plus Wireless Thermometer",
+ "credit": "Image: MEATER",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   750,
+   750,
+   1500
+  ],
+  "headline": "Roast Night, Zero Guesswork",
+  "sub": "Wireless probe · phone alerts · 24 h battery",
+  "badge": {
+   "text": "NO WIRES",
+   "xy": [
+    500,
+    600
+   ]
+  },
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

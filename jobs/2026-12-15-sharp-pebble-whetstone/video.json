@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-15-sharp-pebble-whetstone",
+ "pick": 171,
+ "category": "Home & Kitchen",
+ "asin": "B01FZZUL30",
+ "name": "Sharp Pebble 1000/6000 Whetstone",
+ "credit": "Image: Sharp Pebble",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   2000
+  ],
+  "headline": "Make Dull Knives Sharp Again",
+  "sub": "Two grits · bamboo base · just add water",
+  "badge": {
+   "text": "2-IN-1",
+   "xy": [
+    90,
+    370
+   ]
+  },
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

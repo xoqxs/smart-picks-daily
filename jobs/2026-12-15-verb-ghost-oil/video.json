@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-15-verb-ghost-oil",
+ "pick": 172,
+ "category": "Beauty",
+ "asin": "B00C3HQB9C",
+ "name": "VERB Ghost Oil, 2 fl oz",
+ "credit": "Image: VERB",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1500
+  ],
+  "headline": "The Hair Oil Fine Hair Can Love",
+  "sub": "Smooths frizz · adds shine · weightless",
+  "badge": {
+   "text": "2 OZ",
+   "xy": [
+    690,
+    600
+   ]
+  },
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

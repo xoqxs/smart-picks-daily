@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-15-apc-be600m1-ups",
+ "pick": 173,
+ "category": "Tech",
+ "asin": "B01FWAZEIU",
+ "name": "APC BE600M1 UPS Battery Backup",
+ "credit": "Image: APC",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   730,
+   680,
+   1360
+  ],
+  "headline": "Power Out? Wi-Fi Still On",
+  "sub": "7 outlets · battery backup · USB charging",
+  "badge": {
+   "text": "600VA",
+   "xy": [
+    90,
+    1080
+   ]
+  },
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}
