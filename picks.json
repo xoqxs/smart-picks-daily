@@ -3641,5 +3641,89 @@
   "short_score": 7,
   "kw": "logitech k400 plus",
   "in_weekly": false
+ },
+ {
+  "pick": 170,
+  "date": "2026-12-15",
+  "category": "Home & Kitchen",
+  "sub": "Cookware & Kitchen Tools",
+  "name": "MEATER Plus Smart Bluetooth Wireless Meat Thermometer",
+  "asin": "B07H8WTFHW",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/meat-thermometer): B07H8WTFHW 'MEATER Plus: Smart Bluetooth Wireless Meat Thermometer' – https://www.asinsight.com/report/US/meat-thermometer",
+   "Bob Vila, Reviewed and Outside MEATER Plus reviews link amazon.com/dp/B07H8WTFHW – https://www.bobvila.com/articles/meater-plus-review/ ; https://expertbeacon.com/essentials/product/B07H8WTFHW"
+  ],
+  "amazon": "https://www.amazon.com/dp/B07H8WTFHW?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/meater-plus-review-wire-free-way-to.html",
+  "job": "jobs/2026-12-15-meater-plus",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.4★, ~48K ratings; asinsight 'meat-thermometer' top 10 (#6)",
+  "short_score": 9,
+  "kw": "meater plus",
+  "in_weekly": false
+ },
+ {
+  "pick": 171,
+  "date": "2026-12-15",
+  "category": "Home & Kitchen",
+  "sub": "Cookware & Kitchen Tools",
+  "name": "Sharp Pebble Premium Whetstone Knife Sharpening Stone, 1000/6000 Grit (Bamboo Base & Angle Guide)",
+  "asin": "B01FZZUL30",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/knife-sharpener): B01FZZUL30 'Sharp Pebble Whetstone Knife Sharpener – 1000/6000 Grit' – https://www.asinsight.com/report/US/knife-sharpener",
+   "GearJunkie, Men's Journal (AOL) and Real Homes link amazon.com/dp/B01FZZUL30 – https://gearjunkie.com/knives/sharp-pebble-1000-6000-whetstone-revieww ; https://www.aol.com/lifestyle/tested-best-whetstones-amazon-worth-165826084.html"
+  ],
+  "amazon": "https://www.amazon.com/dp/B01FZZUL30?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/sharp-pebble-whetstone-review-bring.html",
+  "job": "jobs/2026-12-15-sharp-pebble-whetstone",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.6★, ~25.6K ratings; #3 in Sharpening Stones (desertcart.pl); asinsight 'knife-sharpener' top 10 (#7)",
+  "short_score": 8,
+  "kw": "sharp pebble whetstone",
+  "in_weekly": false
+ },
+ {
+  "pick": 172,
+  "date": "2026-12-15",
+  "category": "Beauty",
+  "sub": "Hair Care",
+  "name": "VERB Ghost Oil Weightless Hair Oil, 2 fl oz (60 ml)",
+  "asin": "B00C3HQB9C",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/living-proof): B00C3HQB9C 'VERB Ghost Oil - Weightless Hair Oil for Fine to Medium Hair' – https://www.asinsight.com/report/US/living-proof",
+   "PureWow review links amazon.com/dp/B00C3HQB9C (Verb Ghost Oil); desertcart.co.za prints ASIN B00C3HQB9C, 2 oz – https://purewow.com/beauty/verb-ghost-hair-oil-review ; https://www.desertcart.co.za/products/726276099-ghost-oil-60-ml-2-oz"
+  ],
+  "amazon": "https://www.amazon.com/dp/B00C3HQB9C?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/verb-ghost-oil-review-weightless-shine.html",
+  "job": "jobs/2026-12-15-verb-ghost-oil",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.6★, ~11.6K ratings; asinsight 'living-proof' top 10 (#8)",
+  "short_score": 7,
+  "kw": "verb ghost oil",
+  "in_weekly": false
+ },
+ {
+  "pick": 173,
+  "date": "2026-12-15",
+  "category": "Tech",
+  "sub": "Computer Accessories",
+  "name": "APC Back-UPS BE600M1 Battery Backup & Surge Protector, 600VA/330W, 7 Outlets",
+  "asin": "B01FWAZEIU",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/surge-protector): #1 B01FWAZEIU 'APC UPS 600VA/330W UPS Battery Backup… BE600M1' – https://www.asinsight.com/report/US/surge-protector",
+   "desertcart.com.cy prints ASIN B01FWAZEIU; Smart Home Compared links amazon.com/dp/B01FWAZEIU – https://www.desertcart.com.cy/products/29716830-ups-600va-330w-ups-battery-backup-and-surge-protector-7 ; https://smarthomecompared.com/ups/apc-back-ups-be600m1"
+  ],
+  "amazon": "https://www.amazon.com/dp/B01FWAZEIU?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/apc-ups-battery-backup-be600m1-stay.html",
+  "job": "jobs/2026-12-15-apc-be600m1-ups",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.5★, ~29K ratings; asinsight 'surge-protector' listed first",
+  "short_score": 7,
+  "kw": "apc ups battery backup",
+  "in_weekly": false
  }
 ]
