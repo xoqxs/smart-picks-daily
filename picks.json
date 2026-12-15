@@ -3578,5 +3578,68 @@
   "short_score": 9,
   "kw": "ninja dual basket air fryer",
   "in_weekly": false
+ },
+ {
+  "pick": 167,
+  "date": "2026-12-15",
+  "category": "Home & Kitchen",
+  "sub": "Drinkware & Coffee",
+  "name": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz (Black 2.0)",
+  "asin": "B0DR9PMK1W",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/stanley): #4 B0DR9PMK1W 'STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0' – https://www.asinsight.com/report/US/stanley",
+   "BasketPrice product page prints ASIN B0DR9PMK1W, same name – https://www.basketprice.com/p/stanley-iceflow-2-0-flip-straw-tumbler-30-oz-black-2-0-easy ; Van Life Kitchens review – https://vanlifekitchens.com/reviews/stanley-iceflow-flip-straw-tumbler-30oz"
+  ],
+  "amazon": "https://www.amazon.com/dp/B0DR9PMK1W?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/stanley-iceflow-20-review-ice-cold-sips.html",
+  "job": "jobs/2026-12-15-stanley-iceflow-2-30oz",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.7★, ~73.5K ratings; asinsight 'stanley' #4",
+  "short_score": 8,
+  "kw": "stanley iceflow 2.0",
+  "in_weekly": false
+ },
+ {
+  "pick": 168,
+  "date": "2026-12-15",
+  "category": "Beauty",
+  "sub": "Hair Care",
+  "name": "UNITE Hair 7SECONDS Detangler Leave-In Conditioner Spray, 8 fl oz (236 ml)",
+  "asin": "B00UYBSZ52",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/living-proof): B00UYBSZ52 'UNITE Hair 7SECONDS Detangler Leave-In Conditioner Spray…' – https://www.asinsight.com/report/US/living-proof",
+   "TODAY lists Unite 7Seconds Detangler 8 fl oz with ASIN B00UYBSZ52 – https://www.today.com/shop/best-hair-detanglers-rcna198762"
+  ],
+  "amazon": "https://www.amazon.com/dp/B00UYBSZ52?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/unite-7seconds-detangler-review-knots.html",
+  "job": "jobs/2026-12-15-unite-7seconds-detangler",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.7★, ~14.2K ratings, ~20K/month est.; asinsight 'leave-in-conditioner-spray' #7",
+  "short_score": 7,
+  "kw": "unite 7seconds detangler",
+  "in_weekly": false
+ },
+ {
+  "pick": 169,
+  "date": "2026-12-15",
+  "category": "Tech",
+  "sub": "Computer Accessories",
+  "name": "Logitech K400 Plus Wireless Touch TV Keyboard (Black)",
+  "asin": "B014EUQOGK",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/tv-keyboard): #1 B014EUQOGK 'Logitech K400 Plus Wireless Touch TV Keyboard…' – https://www.asinsight.com/report/US/tv-keyboard",
+   "Windows Central review links amazon.com/dp/B014EUQOGK (920-007119) – https://www.windowscentral.com/logitech-wireless-media-keyboard-review ; PCWorld – https://www.pcworld.com/article/394944/"
+  ],
+  "amazon": "https://www.amazon.com/dp/B014EUQOGK?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/logitech-k400-plus-review-couch.html",
+  "job": "jobs/2026-12-15-logitech-k400-plus",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.4★, ~40K ratings; asinsight 'tv-keyboard' #1",
+  "short_score": 7,
+  "kw": "logitech k400 plus",
+  "in_weekly": false
  }
 ]
