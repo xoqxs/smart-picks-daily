@@ -1,0 +1,19 @@
+{
+ "slug": "2026-12-15-gift-guide-home-office",
+ "name": "9 Home Office Gifts (2026)",
+ "credit": "Images: Logitech, UGREEN, Anker, Samsung, Ember, Nelko",
+ "images": {
+  "kv": "img/collage.jpg"
+ },
+ "pin": {
+  "image": "kv",
+  "crop": [
+   900,
+   900,
+   1800
+  ],
+  "headline": "Home Office Gifts They'll Use Every Day",
+  "sub": "9 desk upgrades for work-from-home people",
+  "button": "See the gift guide →"
+ }
+}

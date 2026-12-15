@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-15-stanley-iceflow-2-30oz",
+ "pick": 167,
+ "category": "Home & Kitchen",
+ "asin": "B0DR9PMK1W",
+ "name": "Stanley IceFlow 2.0 Tumbler, 30 oz",
+ "credit": "Image: Stanley 1913",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   757,
+   757,
+   1515
+  ],
+  "headline": "Stanley IceFlow 2.0: Flip, Sip, Go",
+  "sub": "Flip straw · fold-flat handle · 30 oz",
+  "badge": {
+   "text": "30 OZ",
+   "xy": [
+    660,
+    1090
+   ]
+  },
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

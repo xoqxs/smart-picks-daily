@@ -1,0 +1,30 @@
+{
+ "slug": "2026-12-15-logitech-k400-plus",
+ "pick": 169,
+ "category": "Tech",
+ "asin": "B014EUQOGK",
+ "name": "Logitech K400 Plus Touch TV Keyboard",
+ "credit": "Image: Logitech",
+ "pin": {
+  "image": "pin",
+  "crop": [
+   800,
+   800,
+   1600
+  ],
+  "headline": "Run Your TV PC From the Couch",
+  "sub": "Quiet keys + touchpad in one board",
+  "badge": {
+   "text": "33 FT",
+   "xy": [
+    640,
+    1080
+   ]
+  },
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "pin": "img/kv_pin.jpg"
+ }
+}
