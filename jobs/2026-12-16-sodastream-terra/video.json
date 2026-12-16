@@ -1,0 +1,22 @@
+{
+ "slug": "2026-12-16-sodastream-terra",
+ "pick": 174,
+ "category": "Home & Kitchen",
+ "asin": "B097TD87ZY",
+ "name": "SodaStream Terra Value Bundle",
+ "credit": "Image: SodaStream",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   850,
+   920,
+   1680
+  ],
+  "headline": "Fresh Seltzer at the Push of a Button",
+  "sub": "Cordless · 3 bottles · 2 CO2 cylinders",
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

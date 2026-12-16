@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-16-anker-735-charger",
+ "pick": 177,
+ "category": "Tech",
+ "asin": "B09C5RG6KV",
+ "name": "Anker 735 Charger (Nano II 65W)",
+ "credit": "Image: Anker",
+ "pin": {
+  "image": "kv",
+  "crop": [
+   1000,
+   1000,
+   1900
+  ],
+  "headline": "One Tiny Plug for Laptop, Tablet & Phone",
+  "sub": "2 USB-C + 1 USB-A · folding prongs",
+  "badge": {
+   "text": "65W",
+   "xy": [
+    90,
+    1080
+   ]
+  },
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg"
+ }
+}

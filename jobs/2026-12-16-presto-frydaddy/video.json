@@ -1,0 +1,23 @@
+{
+ "slug": "2026-12-16-presto-frydaddy",
+ "pick": 175,
+ "category": "Home & Kitchen",
+ "asin": "B00005KB37",
+ "name": "Presto FryDaddy 05420",
+ "credit": "Image: Presto",
+ "pin": {
+  "image": "pin",
+  "crop": [
+   850,
+   850,
+   1700
+  ],
+  "headline": "Crispy Fries With Just 4 Cups of Oil",
+  "sub": "No dials · scoop and lid included · 4 servings",
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "pin": "img/kv_pin.jpg"
+ }
+}

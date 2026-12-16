@@ -1,0 +1,19 @@
+{
+ "slug": "2026-12-16-gift-guide-skincare",
+ "name": "9 Skincare Gifts (2026)",
+ "credit": "Images: the brands shown",
+ "images": {
+  "kv": "img/collage.jpg"
+ },
+ "pin": {
+  "image": "kv",
+  "crop": [
+   900,
+   900,
+   1800
+  ],
+  "headline": "Skincare Gifts They'll Use Up",
+  "sub": "9 masks, mists and cleansers for skincare lovers",
+  "button": "See the gift guide →"
+ }
+}
