@@ -3725,5 +3725,89 @@
   "short_score": 7,
   "kw": "apc ups battery backup",
   "in_weekly": false
+ },
+ {
+  "pick": 174,
+  "date": "2026-12-16",
+  "category": "Home & Kitchen",
+  "sub": "Drinkware & Coffee",
+  "name": "SodaStream Terra Sparkling Water Maker, Value Bundle (Black, 2 CO2 Cylinders, 3 Bottles)",
+  "asin": "B097TD87ZY",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/soda-maker): #2 B097TD87ZY 'SodaStream TERRA Sparkling Water Maker, Value Bundle… Black' – https://www.asinsight.com/report/US/soda-maker",
+   "Reviewed links /dp/B097TD87ZY for the Terra; Slickdeals 20109777 links amazon.com/dp/B097TD87ZY (Terra Value Bundle) – https://www.reviewed.com/cooking/best-right-now/best-soda-streams"
+  ],
+  "amazon": "https://www.amazon.com/dp/B097TD87ZY?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/sodastream-terra-review-fresh-seltzer.html",
+  "job": "jobs/2026-12-16-sodastream-terra",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.5★, ~5.4K ratings; asinsight 'soda-maker' #2",
+  "short_score": 9,
+  "kw": "sodastream terra review",
+  "in_weekly": false
+ },
+ {
+  "pick": 175,
+  "date": "2026-12-16",
+  "category": "Home & Kitchen",
+  "sub": "Kitchen Appliances",
+  "name": "Presto 05420 FryDaddy Electric Deep Fryer (Black)",
+  "asin": "B00005KB37",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/deep-fryer): B00005KB37 'Presto 05420 FryDaddy Electric Deep Fryer,Black' – https://www.asinsight.com/report/US/deep-fryer",
+   "Chef's Resource review links amazon.com/dp/B00005KB37 (Presto 05420 FryDaddy); manuals.plus/asin/B00005KB37 – https://www.chefsresource.com/?p=3651"
+  ],
+  "amazon": "https://www.amazon.com/dp/B00005KB37?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/presto-frydaddy-review-crispy-fries.html",
+  "job": "jobs/2026-12-16-presto-frydaddy",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.6★, ~30K ratings; asinsight 'deep-fryer' top 10 (#6)",
+  "short_score": 8,
+  "kw": "presto frydaddy",
+  "in_weekly": false
+ },
+ {
+  "pick": 176,
+  "date": "2026-12-16",
+  "category": "Beauty",
+  "sub": "Skincare",
+  "name": "d'Alba Piedmont White Truffle First Spray Serum, 3.38 fl oz (100 ml)",
+  "asin": "B0BFQ9RD5B",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/tatcha): B0BFQ9RD5B \"d'alba Piedmont Italian White Truffle First Spray Serum (3.38 fl oz)\" – https://www.asinsight.com/report/US/tatcha",
+   "desertcart.tw and desertcart.sg print ASIN B0BFQ9RD5B, 100 ml – https://www.desertcart.tw/cmn/products/725147803-dalba-white-truffle-first-spray-serum-3-4-fl-oz"
+  ],
+  "amazon": "https://www.amazon.com/dp/B0BFQ9RD5B?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/dalba-white-truffle-spray-serum-review.html",
+  "job": "jobs/2026-12-16-dalba-first-spray-serum",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.4★, ~35K ratings; asinsight 'tatcha' top 10 (#7)",
+  "short_score": 9,
+  "kw": "d'alba white truffle spray serum",
+  "in_weekly": false
+ },
+ {
+  "pick": 177,
+  "date": "2026-12-16",
+  "category": "Tech",
+  "sub": "Gadgets & Smart Home",
+  "name": "Anker 735 Charger (Nano II 65W), 3-Port Foldable USB-C Wall Charger (A2667, Black)",
+  "asin": "B09C5RG6KV",
+  "asin_sources": [
+   "ASINsight (asinsight.com/report/US/usb-c-charger): #4 B09C5RG6KV 'Anker Phone Charger, 65W 3-Port Fast Compact Foldable USB C Charger Block' – https://www.asinsight.com/report/US/usb-c-charger",
+   "Notebookcheck links amazon.com/dp/B09C5RG6KV (model A2667); Slickdeals 16388095 prints Model A2667 + dp/B09C5RG6KV – https://www.notebookcheck.net/Anker-s-65W-compact-USB-C-Charger-with-three-ports-is-now-available-at-its-lowest-ever-price-of-29-99.902470.0.html"
+  ],
+  "amazon": "https://www.amazon.com/dp/B09C5RG6KV?tag=desksetuppi07-20",
+  "post": "https://www.yaypicks.com/2026/12/anker-735-charger-review-one-65w-plug.html",
+  "job": "jobs/2026-12-16-anker-735-charger",
+  "short": null,
+  "short_date": null,
+  "sales_signal": "4.7★, ~21K ratings; asinsight 'usb-c-charger' #4",
+  "short_score": 8,
+  "kw": "anker 735 charger",
+  "in_weekly": false
  }
 ]
