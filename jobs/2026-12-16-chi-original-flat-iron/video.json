@@ -1,0 +1,23 @@
+{
+ "slug": "2026-12-16-chi-original-flat-iron",
+ "pick": 179,
+ "category": "Beauty",
+ "asin": "B0009V1YR8",
+ "name": "CHI Original 1\" Ceramic Flat Iron",
+ "credit": "Image: CHI",
+ "pin": {
+  "image": "pin",
+  "crop": [
+   645,
+   645,
+   1291
+  ],
+  "headline": "The Flat Iron People Keep for Years",
+  "sub": "Ceramic floating plates · 11 ft swivel cord",
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "pin": "img/kv_pin.jpg"
+ }
+}

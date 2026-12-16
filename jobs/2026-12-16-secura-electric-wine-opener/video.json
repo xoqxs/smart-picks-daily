@@ -1,0 +1,23 @@
+{
+ "slug": "2026-12-16-secura-electric-wine-opener",
+ "pick": 180,
+ "category": "Home & Kitchen",
+ "asin": "B01261VEOG",
+ "name": "Secura Electric Wine Opener",
+ "credit": "Image: Secura",
+ "pin": {
+  "image": "cellar",
+  "crop": [
+   750,
+   750,
+   1500
+  ],
+  "headline": "Open Wine at the Touch of a Button",
+  "sub": "Rechargeable · foil cutter · up to 30 bottles",
+  "button": "Read the review →"
+ },
+ "images": {
+  "kv": "img/kv.jpg",
+  "cellar": "img/cellar.jpg"
+ }
+}
