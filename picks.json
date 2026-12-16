@@ -364,7 +364,8 @@
   "short_score": 9,
   "in_weekly": true,
   "sub": "Drinkware & Coffee",
-  "weekly": "https://youtu.be/UUiwAZtZX1Q"
+  "weekly": "https://youtu.be/UUiwAZtZX1Q",
+  "gift_long": "https://youtu.be/G8FEpcIo_VM"
  },
  {
   "pick": 18,
@@ -3010,7 +3011,8 @@
   "short": "https://youtube.com/shorts/oq4INE75q4g",
   "short_date": "2026-12-07",
   "in_weekly": false,
-  "batch": "sprint50"
+  "batch": "sprint50",
+  "gift_long": "https://youtu.be/G8FEpcIo_VM"
  },
  {
   "pick": 140,
@@ -3241,7 +3243,8 @@
   "amazon": "https://www.amazon.com/dp/B07NQPYGYD?tag=desksetuppi07-20",
   "short": "https://youtube.com/shorts/fM9SmfWxDS4",
   "short_date": "2026-12-08",
-  "in_weekly": false
+  "in_weekly": false,
+  "gift_long": "https://youtu.be/G8FEpcIo_VM"
  },
  {
   "pick": 151,
@@ -3514,7 +3517,8 @@
   "sales_signal": "4.6★, ~5.4K ratings; asinsight 'curling-iron' #2; basketprice: '#1 in Hair Curling Irons'",
   "short_score": 9,
   "kw": "tymo curlpro plus",
-  "in_weekly": false
+  "in_weekly": false,
+  "gift_long": "https://youtu.be/G8FEpcIo_VM"
  },
  {
   "pick": 164,
@@ -3661,7 +3665,8 @@
   "sales_signal": "4.4★, ~48K ratings; asinsight 'meat-thermometer' top 10 (#6)",
   "short_score": 9,
   "kw": "meater plus",
-  "in_weekly": false
+  "in_weekly": false,
+  "gift_long": "https://youtu.be/G8FEpcIo_VM"
  },
  {
   "pick": 171,
